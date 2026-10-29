@@ -3,7 +3,7 @@
 shell=/usr/bin/fish
 font=JetBrainsMono NF:size=14
 # window padding rightxtopxleftxbottom
-pad=2x2x2x2 center
+pad=5x5x5x5 center
 
 # import colors
 include=~/.local/share/dotfiles/foot/themes/catppuccin-mocha.ini

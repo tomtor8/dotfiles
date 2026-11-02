@@ -79,7 +79,7 @@ if status is-interactive
     # using named capturing group with name level
     # named groups are automatically converted to local variables with the same name
     function custom_tree
-        set matches (string match --regex "tree(?<level>\d+)" $argv[1])
+        string match --regex --quiet 'tree(?<level>\d+)' $argv[1]
         echo "tree -sh --du -L $level"
     end
     abbr -a tree_custom_level --regex "tree\d+" --function custom_tree
@@ -89,14 +89,21 @@ if status is-interactive
     abbr -a dotfiles-up 'rclone sync ~/Code/dotfiles pcloud:backup_linux/dotfiles -v -i'
     abbr -a templates-down 'rclone sync pcloud:backup_linux/templates ~/Templates -v -i'
     abbr -a templates-up 'rclone sync ~/Templates pcloud:backup_linux/templates -v -i'
-    abbr -a notes-down 'rclone sync pcloud:notes ~/Documents/notes -v -i'
-    abbr -a notes-up 'rclone sync ~/Documents/notes pcloud:notes -v -i'
 
     # cd up with .. ... ....
     function multicd
         echo cd (string repeat -n (math (string length -- $argv[1]) - 1) ../)
     end
     abbr --add dotdot --regex '^\.\.+$' --function multicd
+
+    # nvim jump directly to line number
+    # eg, nn85 jumps to line number 85
+    function nvim_jump
+        # -g captures only groups, in this case one group
+        set -l num (string match -rg '^nn(\d+)$' "$argv[1]")
+        echo "nvim +$num"
+    end
+    abbr -a nvim_num --regex '^nn\d+' --function nvim_jump
 
     # ALIASES {{{1
     alias mount-klips='udisksctl mount -b /dev/disk/by-uuid/E2CD-8BAD'

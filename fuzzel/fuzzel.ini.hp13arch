@@ -1,4 +1,4 @@
-include=~/.local/share/dotfiles/fuzzel/themes/ayu-dark-hp13.ini
+include=~/.local/share/dotfiles/fuzzel/themes/ayu-dark-hp16.ini
 font=Lexend Medium:size=16
 use-bold=yes
 icon-theme=Papirus-Dark

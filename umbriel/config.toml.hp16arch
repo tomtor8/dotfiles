@@ -71,7 +71,6 @@ active_text = "#E6B450CC"
 active_unfocused = "#0B0E14FF"
 active_unfocused_text = "#F07178FF"
 
-
 # DP-1 is LG
 [output.eDP-1]
 scale = 1.5
@@ -214,6 +213,15 @@ default_floating_size = { width = 0.9, height = 0.9 }
 "Mod+Shift+7" = "window-move-to-workspace 7"
 "Mod+Shift+8" = "window-move-to-workspace 8"
 "Mod+Shift+9" = "window-move-to-workspace 9"
+"Mod+Alt+Shift+1" = "window-move-to-workspace-silent 1"
+"Mod+Alt+Shift+2" = "window-move-to-workspace-silent 2"
+"Mod+Alt+Shift+3" = "window-move-to-workspace-silent 3"
+"Mod+Alt+Shift+4" = "window-move-to-workspace-silent 4"
+"Mod+Alt+Shift+5" = "window-move-to-workspace-silent 5"
+"Mod+Alt+Shift+6" = "window-move-to-workspace-silent 6"
+"Mod+Alt+Shift+7" = "window-move-to-workspace-silent 7"
+"Mod+Alt+Shift+8" = "window-move-to-workspace-silent 8"
+"Mod+Alt+Shift+9" = "window-move-to-workspace-silent 9"
 
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
 "XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }

@@ -1,0 +1,137 @@
+[general]
+autostart = ["noctalia"]
+show_cheatsheet = true
+
+[layout]
+mode = "scrolling" # "scrolling", "dwindle", "master", "stacking"
+gap = 6
+
+[appearance]
+border_width = 3
+corner_radius = 12
+
+[appearance.title_bar]
+mode = "off" # for stacking layout keep on
+
+[colors]
+background = "#141419FF"
+text_primary = "#E8E8EAFF"
+text_muted = "#8A8A92FF"
+accent_primary = "#7AA3FFFF"
+accent_secondary = "#F5C96BFF"
+warning = "#F5C96BFF"
+error = "#FF6B6BFF"
+insert_hint = "#7FC8FF80"
+backdrop = "#000000FF"
+shadow = "#0000007F"
+
+[colors.border]
+focused = "#B4BEFEDD"
+unfocused = "#313244DD"
+
+# DP-1 is LG
+[output.DP-1]
+scale = 1.5
+workspaces = "dynamic"
+workspace_axis = "vertical"
+
+[input]
+middle_click_paste = false
+
+[input.keyboard]
+layout = "us,sk,es"
+options = "grp:shifts_toggle,caps:escape"
+numlock_toggle = true
+
+[keybinds]
+"Mod" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false }
+"Mod+X" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+"Alt+Space" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Q" = { action = "window-close", repeat = false }
+"Mod+W" = "spawn /home/tom/.local/bin/zen"
+"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+Escape" = "session-quit"
+"Mod+O" = { action = "overview-toggle", repeat = false }
+"Alt+Tab" = "spawn noctalia msg window-switcher hold"
+"Mod+V" = "spawn noctalia msg panel-toggle clipboard"
+
+# Window Focus and Movement
+"Mod+H" = "window-focus-left"
+"Mod+Left" = "window-focus-left"
+"Mod+L" = "window-focus-right"
+"Mod+Right" = "window-focus-right"
+"Mod+K" = "window-focus-up"
+"Mod+J" = "window-focus-down"
+"Mod+Shift+H" = "column-move-left"
+"Mod+Shift+J" = "window-move-down"
+"Mod+Shift+K" = "window-move-up"
+"Mod+Shift+L" = "column-move-right"
+"Mod+Comma" = "window-consume-left"
+"Mod+Period" = "window-consume-right"
+
+# Resizing
+"Mod+Minus" = "window-modify-primary-extent -0.02"
+"Mod+Equal" = "window-modify-primary-extent +0.02"
+"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02"
+"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
+
+# Mouse actions
+"Mod+WheelUp" = { action = "workspace-previous", cooldown_ms = 500 }
+"Mod+WheelDown" = { action = "workspace-next", cooldown_ms = 500 }
+"Mod+WheelRight" = { action = "window-focus-right", cooldown_ms = 500 }
+"Mod+WheelLeft" = { action = "window-focus-left", cooldown_ms = 500 }
+
+# Workspaces
+
+"Mod+1" = "workspace-switch 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+5" = "workspace-switch 5"
+"Mod+6" = "workspace-switch 6"
+"Mod+7" = "workspace-switch 7"
+"Mod+8" = "workspace-switch 8"
+"Mod+9" = "workspace-switch 9"
+"Mod+Shift+1" = "window-move-to-workspace 1"
+"Mod+Shift+2" = "window-move-to-workspace 2"
+"Mod+Shift+3" = "window-move-to-workspace 3"
+"Mod+Shift+4" = "window-move-to-workspace 4"
+"Mod+Shift+5" = "window-move-to-workspace 5"
+"Mod+Shift+6" = "window-move-to-workspace 6"
+"Mod+Shift+7" = "window-move-to-workspace 7"
+"Mod+Shift+8" = "window-move-to-workspace 8"
+"Mod+Shift+9" = "window-move-to-workspace 9"
+
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# Submaps
+
+# Scripts
+"Mod+P" = { action = "submap scripts", repeat = false }
+"submap[scripts],P" = { action = "spawn /home/tom/Projects/fish/find_files/find-pdfs.fish", repeat = false, submap = "reset" }
+"submap[scripts],O" = { action = "spawn /home/tom/.local/share/snippets/scripts/one-liner-to-fuzzel.fish", repeat = false, submap = "reset" }
+"submap[scripts],Z" = { action = "spawn /home/tom/.local/share/snippets/scripts/snip-to-fuzzel.fish", repeat = false, submap = "reset" }
+"submap[scripts],D" = { action = "spawn /home/tom/Projects/fish/find_files/find-dirs.fish", repeat = false, submap = "reset" }
+"submap[scripts],S" = { action = "spawn /home/tom/Projects/fish/find_files/find-scripts.fish", repeat = false, submap = "reset" }
+"submap[scripts],T" = { action = "spawn /home/tom/Projects/fish/find_files/find-text-files.fish", repeat = false, submap = "reset" }
+"submap[scripts],M" = { action = "spawn /home/tom/Projects/fish/find_files/find-music.fish", repeat = false, submap = "reset" }
+"submap[scripts],Escape" = "submap reset"
+
+# Toggles
+"Mod+T" = { action = "submap toggles", repeat = false }
+"submap[toggles],F" = { action = "window-toggle-floating", repeat = false, submap = "reset" }
+"submap[toggles],C" = { action = "cheatsheet-toggle", repeat = false, submap = "reset" }
+"submap[toggles],S" = { action = "window-toggle-fullscreen", repeat = false, submap = "reset" }
+"submap[toggles],M" = { action = "window-toggle-maximize", repeat = false, submap = "reset" }
+"submap[toggles],E" = { action = "window-toggle-maximize-to-edges", repeat = false, submap = "reset" }
+"submap[toggles],B" = { action = "spawn noctalia msg bar-toggle", repeat = false, submap = "reset" }
+"submap[toggles],T" = { action = "column-toggle-tabbed", repeat = false, submap = "reset" }
+"submap[toggles],Escape" = "submap reset"
+# Screenshot

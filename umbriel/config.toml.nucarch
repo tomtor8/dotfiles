@@ -173,10 +173,10 @@ default_floating_size = { width = 0.9, height = 0.9 }
 "Mod+BracketRight" = "window-consume-or-expel-right"
 
 # Resizing
-"Mod+Minus" = "window-modify-primary-extent -0.02"
-"Mod+Equal" = "window-modify-primary-extent +0.02"
-"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.02"
-"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
+"Mod+Minus" = "window-modify-primary-extent -0.1"
+"Mod+Equal" = "window-modify-primary-extent +0.1"
+"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.1"
+"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.1"
 
 # Mouse actions
 "Mod+WheelUp" = { action = "workspace-previous", cooldown_ms = 500 }

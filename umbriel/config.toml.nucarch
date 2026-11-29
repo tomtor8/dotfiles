@@ -4,6 +4,7 @@ files = [
   "/usr/share/umbriel/effects/animation/squash/effect.toml",
   "/usr/share/umbriel/effects/animation/workspace_wipe/effect.toml",
   "~/.local/share/dotfiles/umbriel/keybinds.toml",
+  "~/.local/share/dotfiles/umbriel/colors-nucarch.toml",
 ]
 
 [animation.windows_in]
@@ -58,33 +59,6 @@ font = "Lexend 10"
 button_corner_radius = 2
 button_glyph = "never"
 
-[colors]
-background = "#141419FF"
-text_primary = "#E8E8EAFF"
-text_muted = "#8A8A92FF"
-accent_primary = "#7AA3FFFF"
-accent_secondary = "#F5C96BFF"
-warning = "#F5C96BFF"
-error = "#FF6B6BFF"
-insert_hint = "#7FC8FF80"
-backdrop = "#000000FF"
-shadow = "#0000007F"
-
-[colors.border]
-focused = "#B4BEFEDD"
-unfocused = "#313244DD"
-
-[colors.tab_bar]
-active = "#141419FF"
-active_text = "#7AA3FFFF"
-
-[colors.title_bar]
-background = "#1e1f23"
-background_unfocused = "#1e1f23"
-close = "#f38ba8"
-minimize = "#f9e2af"
-maximize = "#89b4fa"
-
 # DP-1 is LG, eDP-1 is hp16
 [output.DP-1]
 scale = 1.5
@@ -117,6 +91,11 @@ spawn_when_empty = "foot --app-id kew -e kew"
 hide_when_empty = true
 
 [[scratchpad]]
+name = "notes"
+spawn_when_empty = "foot --app-id scratch-notes -e nvim ~/Documents/scratch/scratchpad.md"
+hide_when_empty = true
+
+[[scratchpad]]
 name = "monitor"
 spawn_when_empty = "foot --app-id scratch-monitor -e btop"
 hide_when_empty = true
@@ -143,6 +122,10 @@ match.app_id = "^scratch-terminal$"
 default_floating_size = { width = 0.5, height = 0.6 }
 
 [[window_rule]]
+match.app_id = "^scratch-notes$"
+default_floating_size = { width = 0.5, height = 0.8 }
+
+[[window_rule]]
 match.app_id = "^scratch-monitor$"
 default_floating_size = { width = 0.9, height = 0.9 }
 
@@ -154,6 +137,10 @@ title_bar = "on"
 # Hide the bar while maximized to the edges
 [[window_rule]]
 match.is_maximized_to_edges = true
+title_bar = "off"
+
+[[window_rule]]
+match.is_scratchpad = true
 title_bar = "off"
 
 # Darken everything behind the launcher

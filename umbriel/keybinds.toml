@@ -17,6 +17,7 @@
 "Mod+Alt+M" = "scratchpad-toggle music"
 "Mod+Alt+T" = "scratchpad-toggle terminal"
 "Mod+Alt+B" = "scratchpad-toggle monitor"
+"Mod+Alt+N" = "scratchpad-toggle notes"
 "Mod+Alt+S" = "scratchpad-toggle myscratch"
 "Mod+Shift+S" = "window-move-to-scratchpad myscratch"
 "Mod+Ctrl+S" = "window-restore-from-scratchpad myscratch"

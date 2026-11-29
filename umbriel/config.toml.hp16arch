@@ -108,6 +108,11 @@ spawn_when_empty = "foot --app-id kew -e kew"
 hide_when_empty = true
 
 [[scratchpad]]
+name = "notes"
+spawn_when_empty = "foot --app-id scratch-notes -e nvim ~/Documents/scratch/scratchpad.md"
+hide_when_empty = true
+
+[[scratchpad]]
 name = "monitor"
 spawn_when_empty = "foot --app-id scratch-monitor -e btop"
 hide_when_empty = true
@@ -134,5 +139,28 @@ match.app_id = "^scratch-terminal$"
 default_floating_size = { width = 0.5, height = 0.6 }
 
 [[window_rule]]
+match.app_id = "^scratch-notes$"
+default_floating_size = { width = 0.5, height = 0.8 }
+
+[[window_rule]]
 match.app_id = "^scratch-monitor$"
 default_floating_size = { width = 0.9, height = 0.9 }
+
+# Title bars only in the stacking layout
+[[window_rule]]
+match.layout = "stacking"
+title_bar = "on"
+
+# Hide the bar while maximized to the edges
+[[window_rule]]
+match.is_maximized_to_edges = true
+title_bar = "off"
+
+[[window_rule]]
+match.is_scratchpad = true
+title_bar = "off"
+
+# Darken everything behind the launcher
+[[layer_rule]]
+match.namespace = "^launcher$"
+dim_behind = 0.6

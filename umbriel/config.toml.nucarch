@@ -1,39 +1,47 @@
 [include]
 files = [
-"/usr/share/umbriel/effects/animation/reveal/effect.toml",
-"/usr/share/umbriel/effects/animation/squash/effect.toml",
-"/usr/share/umbriel/effects/animation/workspace_wipe/effect.toml",
+  "/usr/share/umbriel/effects/animation/reveal/effect.toml",
+  "/usr/share/umbriel/effects/animation/squash/effect.toml",
+  "/usr/share/umbriel/effects/animation/workspace_wipe/effect.toml",
+  "~/.local/share/dotfiles/umbriel/keybinds.toml",
 ]
 
 [animation.windows_in]
-curve = "spring:1,900"
+curve = "spring:1,400"
 style = "popin"
 scale = 0.5
 
 [animation.windows_out]
-curve = "spring:1,1400"
+curve = "spring:1,600"
 style = "popin"
 scale = 0.8
 
 [animation.windows_move]
 enabled = true
-curve = "spring:1,800"
+curve = "spring:1,300"
 
 [animation.windows_resize]
 enabled = true
-curve = "spring:1,900"
+curve = "spring:1,200"
+
+[animation.dialogs]
+dim = 0.6
 
 [animation.workspaces]
 style = "slide"
 enabled = true
 curve = "spring:0.9,400"
 
+[animation.scratchpad]
+dim = 0.5
+blur = true
+
 [general]
 autostart = ["noctalia"]
 show_cheatsheet = true
 
 [layout]
-mode = "scrolling" # "scrolling", "dwindle", "master", "stacking"
+mode = "scrolling"  # "scrolling", "dwindle", "master", "stacking"
 gap = 6
 
 [appearance]
@@ -45,7 +53,7 @@ style = "titles"
 font = "Lexend Bold 10"
 
 [appearance.title_bar]
-mode = "off" # for stacking layout keep on
+mode = "off"  # for stacking layout keep on
 
 [colors]
 background = "#141419FF"
@@ -127,141 +135,3 @@ default_floating_size = { width = 0.5, height = 0.6 }
 [[window_rule]]
 match.app_id = "^scratch-monitor$"
 default_floating_size = { width = 0.9, height = 0.9 }
-
-[keybinds]
-"Mod" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false }
-"Mod+X" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
-"Alt+Space" = "spawn noctalia msg panel-toggle launcher"
-"Mod+Q" = { action = "window-close", repeat = false }
-"Mod+W" = "spawn /home/tom/.local/bin/zen"
-"Mod+Return" = { action = "spawn kitty", repeat = false }
-"Mod+Escape" = "session-quit"
-"Mod+O" = { action = "overview-toggle", repeat = false }
-"Alt+Tab" = "spawn noctalia msg window-switcher hold"
-"Mod+V" = "spawn noctalia msg panel-toggle clipboard"
-
-# Scratchpad Keybinds
-
-"Mod+Alt+M" = "scratchpad-toggle music"
-"Mod+Alt+T" = "scratchpad-toggle terminal"
-"Mod+Alt+B" = "scratchpad-toggle monitor"
-"Mod+Alt+S" = "scratchpad-toggle myscratch"
-"Mod+Shift+S" = "window-move-to-scratchpad myscratch"
-"Mod+Ctrl+S" = "window-restore-from-scratchpad myscratch"
-
-# Window Focus and Movement
-"Mod+H" = "window-focus-or-output-left"
-"Mod+Left" = "window-focus-or-output-left"
-"Ctrl+Left" = "layout-scroll-left"
-"Mod+Alt+H" = "column-focus-tab-previous"
-"Mod+Alt+L" = "column-focus-tab-next"
-"Mod+L" = "window-focus-or-output-right"
-"Mod+Right" = "window-focus-or-output-right"
-"Ctrl+Right" = "layout-scroll-right"
-"Mod+K" = "window-focus-or-workspace-up"
-"Mod+Up" = "window-focus-or-workspace-up"
-"Mod+J" = "window-focus-or-workspace-down"
-"Mod+Down" = "window-focus-or-workspace-down"
-"Mod+Shift+H" = "window-move-or-output-left"
-"Mod+Shift+J" = "window-move-or-workspace-down"
-"Mod+Shift+K" = "window-move-or-workspace-up"
-"Mod+Shift+L" = "window-move-or-output-right"
-"Mod+Comma" = "window-consume-left"
-"Mod+Period" = "window-consume-right"
-"Mod+BracketLeft" = "window-consume-or-expel-left"
-"Mod+BracketRight" = "window-consume-or-expel-right"
-
-# Resizing
-"Mod+Minus" = "window-modify-primary-extent -0.1"
-"Mod+Equal" = "window-modify-primary-extent +0.1"
-"Mod+Ctrl+Minus" = "window-modify-secondary-extent -0.1"
-"Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.1"
-
-# Mouse actions
-"Mod+WheelUp" = { action = "workspace-previous", cooldown_ms = 500 }
-"Mod+WheelDown" = { action = "workspace-next", cooldown_ms = 500 }
-"Ctrl+WheelRight" = { action = "layout-scroll-right" }
-"Ctrl+WheelLeft" = { action = "layout-scroll-left" }
-"Mod+WheelRight" = { action = "window-focus-right", cooldown_ms =  500 }
-"Mod+WheelLeft" = { action = "window-focus-left", cooldown_ms = 500 }
-
-# Workspaces
-
-"Mod+1" = "workspace-switch 1"
-"Mod+2" = "workspace-switch 2"
-"Mod+3" = "workspace-switch 3"
-"Mod+4" = "workspace-switch 4"
-"Mod+5" = "workspace-switch 5"
-"Mod+6" = "workspace-switch 6"
-"Mod+7" = "workspace-switch 7"
-"Mod+8" = "workspace-switch 8"
-"Mod+9" = "workspace-switch 9"
-"Mod+Shift+1" = "window-move-to-workspace 1"
-"Mod+Shift+2" = "window-move-to-workspace 2"
-"Mod+Shift+3" = "window-move-to-workspace 3"
-"Mod+Shift+4" = "window-move-to-workspace 4"
-"Mod+Shift+5" = "window-move-to-workspace 5"
-"Mod+Shift+6" = "window-move-to-workspace 6"
-"Mod+Shift+7" = "window-move-to-workspace 7"
-"Mod+Shift+8" = "window-move-to-workspace 8"
-"Mod+Shift+9" = "window-move-to-workspace 9"
-"Mod+Alt+Shift+1" = "window-move-to-workspace-silent 1"
-"Mod+Alt+Shift+2" = "window-move-to-workspace-silent 2"
-"Mod+Alt+Shift+3" = "window-move-to-workspace-silent 3"
-"Mod+Alt+Shift+4" = "window-move-to-workspace-silent 4"
-"Mod+Alt+Shift+5" = "window-move-to-workspace-silent 5"
-"Mod+Alt+Shift+6" = "window-move-to-workspace-silent 6"
-"Mod+Alt+Shift+7" = "window-move-to-workspace-silent 7"
-"Mod+Alt+Shift+8" = "window-move-to-workspace-silent 8"
-"Mod+Alt+Shift+9" = "window-move-to-workspace-silent 9"
-
-"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
-"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
-"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
-"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
-"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
-"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
-"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
-"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
-
-# Submaps
-
-# Scripts
-"Mod+P" = { action = "submap scripts", repeat = false }
-"submap[scripts],P" = { action = "spawn /home/tom/Projects/fish/find_files/find-pdfs.fish", repeat = false, submap = "reset" }
-"submap[scripts],O" = { action = "spawn /home/tom/.local/share/snippets/scripts/one-liner-to-fuzzel.fish", repeat = false, submap = "reset" }
-"submap[scripts],Z" = { action = "spawn /home/tom/.local/share/snippets/scripts/snip-to-fuzzel.fish", repeat = false, submap = "reset" }
-"submap[scripts],D" = { action = "spawn /home/tom/Projects/fish/find_files/find-dirs.fish", repeat = false, submap = "reset" }
-"submap[scripts],S" = { action = "spawn /home/tom/Projects/fish/find_files/find-scripts.fish", repeat = false, submap = "reset" }
-"submap[scripts],T" = { action = "spawn /home/tom/Projects/fish/find_files/find-text-files.fish", repeat = false, submap = "reset" }
-"submap[scripts],M" = { action = "spawn /home/tom/Projects/fish/find_files/find-music.fish", repeat = false, submap = "reset" }
-"submap[scripts],Escape" = "submap reset"
-
-# Toggles
-"Mod+T" = { action = "submap toggles", repeat = false }
-"submap[toggles],F" = { action = "window-toggle-floating", repeat = false, submap = "reset" }
-"submap[toggles],C" = { action = "cheatsheet-toggle", repeat = false, submap = "reset" }
-"submap[toggles],S" = { action = "window-toggle-fullscreen", repeat = false, submap = "reset" }
-"submap[toggles],M" = { action = "window-toggle-maximize", repeat = false, submap = "reset" }
-"submap[toggles],E" = { action = "window-toggle-maximize-to-edges", repeat = false, submap = "reset" }
-"submap[toggles],B" = { action = "spawn noctalia msg bar-toggle", repeat = false, submap = "reset" }
-"submap[toggles],T" = { action = "column-toggle-tabbed", repeat = false, submap = "reset" }
-"submap[toggles],Escape" = "submap reset"
-
-# Screenshot
-"Mod+S" = { action = "submap screenshots", repeat = false }
-"submap[screenshots],R" = { action = "spawn noctalia msg screenshot-region", repeat = false, submap = "reset" }
-"submap[screenshots],F" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false, submap = "reset" }
-"submap[screenshots],O" = { action = "spawn /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish --strip-newlines", repeat = false, submap = "reset" }
-"submap[screenshots],L" = { action = "spawn /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish", repeat = false, submap = "reset" }
-"submap[screenshots],Escape" = "submap reset"
-
-# Floating Window Presets script arguments are width & height fractions
-"Mod+F" = { action = "submap floats", repeat = false }
-"submap[floats],1" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.5 0.6", repeat = false, submap = "reset" }
-"submap[floats],2" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.6 0.7", repeat = false, submap = "reset" }
-"submap[floats],3" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.7 0.8", repeat = false, submap = "reset" }
-"submap[floats],4" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.8 0.9", repeat = false, submap = "reset" }
-"submap[floats],5" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.9 0.9", repeat = false, submap = "reset" }
-"submap[floats],6" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.5 0.93", repeat = false, submap = "reset" }
-"submap[floats],Escape" = "submap reset"

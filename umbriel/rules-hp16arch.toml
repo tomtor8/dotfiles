@@ -1,0 +1,37 @@
+# Rules
+[[window_rule]]
+match.app_id = "^kew$"
+default_scratchpad = "music"
+default_floating_size = { width = 0.4, height = 0.8 }
+default_focused = true
+
+[[window_rule]]
+match.app_id = "^scratch-terminal$"
+default_floating_size = { width = 0.5, height = 0.6 }
+
+[[window_rule]]
+match.app_id = "^scratch-notes$"
+default_floating_size = { width = 0.5, height = 0.8 }
+
+[[window_rule]]
+match.app_id = "^scratch-monitor$"
+default_floating_size = { width = 0.9, height = 0.9 }
+
+# Title bars only in the stacking layout
+[[window_rule]]
+match.layout = "stacking"
+title_bar = "on"
+
+# Hide the bar while maximized to the edges
+[[window_rule]]
+match.is_maximized_to_edges = true
+title_bar = "off"
+
+[[window_rule]]
+match.is_scratchpad = true
+title_bar = "off"
+
+# Darken everything behind the launcher
+[[layer_rule]]
+match.namespace = "^launcher$"
+dim_behind = 0.6

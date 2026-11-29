@@ -1,0 +1,30 @@
+[colors]
+background = "#141419FF"
+text_primary = "#E8E8EAFF"
+text_muted = "#8A8A92FF"
+accent_primary = "#7AA3FFFF"
+accent_secondary = "#F5C96BFF"
+warning = "#F5C96BFF"
+error = "#FF6B6BFF"
+insert_hint = "#7FC8FF80"
+backdrop = "#000000FF"
+shadow = "#0000007F"
+
+[colors.border]
+focused = "#F9AF4FEE"
+unfocused = "#3E4B59CC"
+
+[colors.tab_bar]
+background = "#0B0E14FF"
+text = "#B3B1ADCC"
+active = "#0B0E14FF"
+active_text = "#E6B450CC"
+active_unfocused = "#0B0E14FF"
+active_unfocused_text = "#F07178FF"
+
+[colors.title_bar]
+background = "#1E222AFF"
+background_unfocused = "#1E222AFF"
+close = "#EA6C73FF"
+minimize = "#F9AF4FFF"
+maximize = "#53BDFAFF"

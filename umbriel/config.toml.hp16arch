@@ -4,6 +4,8 @@ files = [
   "/usr/share/umbriel/effects/animation/squash/effect.toml",
   "/usr/share/umbriel/effects/animation/workspace_wipe/effect.toml",
   "~/.local/share/dotfiles/umbriel/keybinds.toml",
+  "~/.local/share/dotfiles/umbriel/colors-hp16arch.toml",
+  "~/.local/share/dotfiles/umbriel/rules-hp16arch.toml",
 ]
 
 [animation.windows_in]
@@ -34,8 +36,11 @@ autostart = ["noctalia"]
 show_cheatsheet = true
 
 [layout]
-mode = "scrolling" # "scrolling", "dwindle", "master", "stacking"
+mode = "dwindle" # "scrolling", "dwindle", "master", "stacking"
 gap = 6
+
+[layout.scrolling]
+default_extent_fraction = 0.5
 
 [appearance]
 border_width = 3
@@ -47,30 +52,9 @@ font = "Lexend Bold 10"
 
 [appearance.title_bar]
 mode = "off" # for stacking layout keep on
-
-[colors]
-background = "#141419FF"
-text_primary = "#E8E8EAFF"
-text_muted = "#8A8A92FF"
-accent_primary = "#7AA3FFFF"
-accent_secondary = "#F5C96BFF"
-warning = "#F5C96BFF"
-error = "#FF6B6BFF"
-insert_hint = "#7FC8FF80"
-backdrop = "#000000FF"
-shadow = "#0000007F"
-
-[colors.border]
-focused = "#E6B450CC"
-unfocused = "#3E4B59CC"
-
-[colors.tab_bar]
-background = "#0B0E14FF"
-text = "#B3B1ADCC"
-active = "#0B0E14FF"
-active_text = "#E6B450CC"
-active_unfocused = "#0B0E14FF"
-active_unfocused_text = "#F07178FF"
+font = "Lexend 10"
+button_corner_radius = 2
+button_glyph = "never"
 
 # DP-1 is LG
 [output.eDP-1]
@@ -125,42 +109,3 @@ hide_when_empty = true
 [[scratchpad]]
 name = "myscratch"
 hide_when_empty = true
-
-# Window Rules
-
-[[window_rule]]
-match.app_id = "^kew$"
-default_scratchpad = "music"
-default_floating_size = { width = 0.4, height = 0.8 }
-default_focused = true
-
-[[window_rule]]
-match.app_id = "^scratch-terminal$"
-default_floating_size = { width = 0.5, height = 0.6 }
-
-[[window_rule]]
-match.app_id = "^scratch-notes$"
-default_floating_size = { width = 0.5, height = 0.8 }
-
-[[window_rule]]
-match.app_id = "^scratch-monitor$"
-default_floating_size = { width = 0.9, height = 0.9 }
-
-# Title bars only in the stacking layout
-[[window_rule]]
-match.layout = "stacking"
-title_bar = "on"
-
-# Hide the bar while maximized to the edges
-[[window_rule]]
-match.is_maximized_to_edges = true
-title_bar = "off"
-
-[[window_rule]]
-match.is_scratchpad = true
-title_bar = "off"
-
-# Darken everything behind the launcher
-[[layer_rule]]
-match.namespace = "^launcher$"
-dim_behind = 0.6

@@ -4,12 +4,13 @@
 "Mod+X" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Alt+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = { action = "window-close", repeat = false }
-"Mod+W" = "spawn /home/tom/.local/bin/zen"
+"Mod+W" = "spawn ~/.local/bin/zen"
 "Mod+Return" = { action = "spawn kitty", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+O" = { action = "overview-toggle", repeat = false }
 "Alt+Tab" = "spawn noctalia msg window-switcher hold"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
+"Mod+Space" = { action = "spawn ~/Projects/fish/umbriel_scripts/umbriel-actions.fish", repeat = false }
 
 # Scratchpad Keybinds
 
@@ -99,13 +100,13 @@
 
 # Scripts
 "Mod+P" = { action = "submap scripts", repeat = false }
-"submap[scripts],P" = { action = "spawn /home/tom/Projects/fish/find_files/find-pdfs.fish", repeat = false, submap = "reset" }
-"submap[scripts],O" = { action = "spawn /home/tom/.local/share/snippets/scripts/one-liner-to-fuzzel.fish", repeat = false, submap = "reset" }
-"submap[scripts],Z" = { action = "spawn /home/tom/.local/share/snippets/scripts/snip-to-fuzzel.fish", repeat = false, submap = "reset" }
-"submap[scripts],D" = { action = "spawn /home/tom/Projects/fish/find_files/find-dirs.fish", repeat = false, submap = "reset" }
-"submap[scripts],S" = { action = "spawn /home/tom/Projects/fish/find_files/find-scripts.fish", repeat = false, submap = "reset" }
-"submap[scripts],T" = { action = "spawn /home/tom/Projects/fish/find_files/find-text-files.fish", repeat = false, submap = "reset" }
-"submap[scripts],M" = { action = "spawn /home/tom/Projects/fish/find_files/find-music.fish", repeat = false, submap = "reset" }
+"submap[scripts],P" = { action = "spawn ~/Projects/fish/find_files/find-pdfs.fish", repeat = false, submap = "reset" }
+"submap[scripts],O" = { action = "spawn ~/.local/share/snippets/scripts/one-liner-to-fuzzel.fish", repeat = false, submap = "reset" }
+"submap[scripts],Z" = { action = "spawn ~/.local/share/snippets/scripts/snip-to-fuzzel.fish", repeat = false, submap = "reset" }
+"submap[scripts],D" = { action = "spawn ~/Projects/fish/find_files/find-dirs.fish", repeat = false, submap = "reset" }
+"submap[scripts],S" = { action = "spawn ~/Projects/fish/find_files/find-scripts.fish", repeat = false, submap = "reset" }
+"submap[scripts],T" = { action = "spawn ~/Projects/fish/find_files/find-text-files.fish", repeat = false, submap = "reset" }
+"submap[scripts],M" = { action = "spawn ~/Projects/fish/find_files/find-music.fish", repeat = false, submap = "reset" }
 "submap[scripts],Escape" = "submap reset"
 
 # Toggles
@@ -123,16 +124,16 @@
 "Mod+S" = { action = "submap screenshots", repeat = false }
 "submap[screenshots],R" = { action = "spawn noctalia msg screenshot-region", repeat = false, submap = "reset" }
 "submap[screenshots],F" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false, submap = "reset" }
-"submap[screenshots],O" = { action = "spawn /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish --strip-newlines", repeat = false, submap = "reset" }
-"submap[screenshots],L" = { action = "spawn /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish", repeat = false, submap = "reset" }
+"submap[screenshots],O" = { action = "spawn ~/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish --strip-newlines", repeat = false, submap = "reset" }
+"submap[screenshots],L" = { action = "spawn ~/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish", repeat = false, submap = "reset" }
 "submap[screenshots],Escape" = "submap reset"
 
 # Floating Window Presets script arguments are width & height fractions
 "Mod+F" = { action = "submap floats", repeat = false }
-"submap[floats],1" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.5 0.6", repeat = false, submap = "reset" }
-"submap[floats],2" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.6 0.7", repeat = false, submap = "reset" }
-"submap[floats],3" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.7 0.8", repeat = false, submap = "reset" }
-"submap[floats],4" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.8 0.9", repeat = false, submap = "reset" }
-"submap[floats],5" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.9 0.9", repeat = false, submap = "reset" }
-"submap[floats],6" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.5 0.93", repeat = false, submap = "reset" }
+"submap[floats],1" = { action = "spawn ~/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.5 0.6", repeat = false, submap = "reset" }
+"submap[floats],2" = { action = "spawn ~/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.6 0.7", repeat = false, submap = "reset" }
+"submap[floats],3" = { action = "spawn ~/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.7 0.8", repeat = false, submap = "reset" }
+"submap[floats],4" = { action = "spawn ~/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.8 0.9", repeat = false, submap = "reset" }
+"submap[floats],5" = { action = "spawn ~/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.9 0.9", repeat = false, submap = "reset" }
+"submap[floats],6" = { action = "spawn ~/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.5 0.93", repeat = false, submap = "reset" }
 "submap[floats],Escape" = "submap reset"

@@ -255,3 +255,13 @@ default_floating_size = { width = 0.9, height = 0.9 }
 "submap[screenshots],O" = { action = "spawn /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish --strip-newlines", repeat = false, submap = "reset" }
 "submap[screenshots],L" = { action = "spawn /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish", repeat = false, submap = "reset" }
 "submap[screenshots],Escape" = "submap reset"
+
+# Floating Window Presets script arguments are width & height fractions
+"Mod+F" = { action = "submap floats", repeat = false }
+"submap[floats],1" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.5 0.6", repeat = false, submap = "reset" }
+"submap[floats],2" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.6 0.7", repeat = false, submap = "reset" }
+"submap[floats],3" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.7 0.8", repeat = false, submap = "reset" }
+"submap[floats],4" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.8 0.9", repeat = false, submap = "reset" }
+"submap[floats],5" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.9 0.9", repeat = false, submap = "reset" }
+"submap[floats],6" = { action = "spawn /home/tom/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.5 0.93", repeat = false, submap = "reset" }
+"submap[floats],Escape" = "submap reset"

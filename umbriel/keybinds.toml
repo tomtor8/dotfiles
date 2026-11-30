@@ -12,6 +12,8 @@
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+Space" = { action = "spawn ~/Projects/fish/umbriel_scripts/umbriel-actions.fish", repeat = false }
 "Mod+E" = { action = "spawn ~/.local/bin/strata", repeat = false }
+"Mod+C" = { action = "spawn noctalia msg plugin oldirtty/color_picker:service all pick", repeat = false }
+"Mod+Alt+C" = { action = "spawn noctalia msg panel-toggle oldirtty/color_picker:panel", repeat = false }
 
 # Scratchpad Keybinds
 

@@ -31,6 +31,10 @@ style = "slide"
 enabled = true
 curve = "spring:0.9,400"
 
+[animation.scratchpad]
+dim = 0.6
+blur = true
+
 [general]
 autostart = ["noctalia"]
 show_cheatsheet = true

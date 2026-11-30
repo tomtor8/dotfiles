@@ -14,6 +14,7 @@
 "Mod+E" = { action = "spawn ~/.local/bin/strata", repeat = false }
 "Mod+C" = { action = "spawn noctalia msg plugin oldirtty/color_picker:service all pick", repeat = false }
 "Mod+Alt+C" = { action = "spawn noctalia msg panel-toggle oldirtty/color_picker:panel", repeat = false }
+"Ctrl+Space" = { action = "spawn noctalia msg panel-toggle nightwatch75/file-search:panel", repeat = false }
 
 # Scratchpad Keybinds
 

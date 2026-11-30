@@ -10,7 +10,7 @@
 "Mod+O" = { action = "overview-toggle", repeat = false }
 "Alt+Tab" = "spawn noctalia msg window-switcher hold"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
-"Mod+Space" = { action = "spawn ~/Projects/fish/umbriel_scripts/umbriel-actions.fish", repeat = false }
+"Mod+Space" = { action = "spawn ~/Projects/fish/other/win-manager-actions.fish", repeat = false }
 "Mod+E" = { action = "spawn ~/.local/bin/strata", repeat = false }
 "Mod+C" = { action = "spawn noctalia msg plugin oldirtty/color_picker:service all pick", repeat = false }
 "Mod+Alt+C" = { action = "spawn noctalia msg panel-toggle oldirtty/color_picker:panel", repeat = false }
@@ -111,7 +111,7 @@
 "submap[scripts],S" = { action = "spawn ~/Projects/fish/find_files/find-scripts.fish", repeat = false, submap = "reset" }
 "submap[scripts],T" = { action = "spawn ~/Projects/fish/find_files/find-text-files.fish", repeat = false, submap = "reset" }
 "submap[scripts],M" = { action = "spawn ~/Projects/fish/find_files/find-music.fish", repeat = false, submap = "reset" }
-"submap[scripts],W" = { action = "spawn ~/Projects/fish/umbriel_scripts/buku-fuzzel.fish", repeat = false, submap = "reset" }
+"submap[scripts],W" = { action = "spawn ~/Projects/fish/other/buku-fuzzel.fish", repeat = false, submap = "reset" }
 "submap[scripts],Escape" = "submap reset"
 
 # Toggles

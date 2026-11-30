@@ -1,9 +1,5 @@
 # Scratchpad Rules
 [[window_rule]]
-match.is_scratchpad = true
-title_bar = "off"
-
-[[window_rule]]
 match.app_id = "^kew$"
 default_scratchpad = "music"
 default_floating_size = { width = 0.4, height = 0.8 }
@@ -31,7 +27,12 @@ title_bar = "on"
 match.is_maximized_to_edges = true
 title_bar = "off"
 
+[[window_rule]]
+match.is_scratchpad = true
+title_bar = "off"
+
 # Darken everything behind the launcher
 [[layer_rule]]
 match.namespace = "^launcher$"
 dim_behind = 0.6
+

@@ -43,8 +43,19 @@ gap = 6
 default_extent_fraction = 0.5
 
 [appearance]
+prefer_no_csd = true
 border_width = 3
 corner_radius = 12
+
+[appearance.blur]
+enabled = true
+optimized = true
+passes = 2
+radius = 3
+noise = 0.02
+brightness = 0.9
+contrast = 0.9
+saturation = 1.1
 
 [appearance.tab_bar]
 style = "titles"

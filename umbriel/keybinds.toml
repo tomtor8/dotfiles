@@ -18,7 +18,7 @@
 # Scratchpad Keybinds
 
 "Mod+Alt+M" = "scratchpad-toggle music"
-"Mod+Alt+T" = "scratchpad-toggle terminal"
+"Mod+Alt+Return" = "scratchpad-toggle terminal"
 "Mod+Alt+B" = "scratchpad-toggle monitor"
 "Mod+Alt+N" = "scratchpad-toggle notes"
 "Mod+Alt+S" = "scratchpad-toggle myscratch"

@@ -43,8 +43,8 @@
 "Mod+Shift+J" = "window-move-or-workspace-down"
 "Mod+Shift+K" = "window-move-or-workspace-up"
 "Mod+Shift+L" = "window-move-or-output-right"
-"Mod+Comma" = "window-consume-left"
-"Mod+Period" = "window-consume-right"
+# "Mod+Comma" = "window-consume-left"
+# "Mod+Period" = "window-consume-right"
 "Mod+BracketLeft" = "window-consume-or-expel-left"
 "Mod+BracketRight" = "window-consume-or-expel-right"
 
@@ -143,3 +143,21 @@
 "submap[floats],5" = { action = "spawn ~/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.9 0.9", repeat = false, submap = "reset" }
 "submap[floats],6" = { action = "spawn ~/Projects/fish/umbriel_scripts/float-resize-wins.fish 0.5 0.93", repeat = false, submap = "reset" }
 "submap[floats],Escape" = "submap reset"
+
+# Noctalia panels
+"Mod+Comma" = { action = "submap panels", repeat = false }
+"submap[panels],Comma" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false, submap = "reset" }
+"submap[panels],Period" = { action = "spawn noctalia msg settings-toggle", repeat = false, submap = "reset" }
+"submap[panels],P" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false, submap = "reset" }
+"submap[panels],M" = { action = "spawn noctalia msg panel-toggle control-center media", repeat = false, submap = "reset" }
+"submap[panels],A" = { action = "spawn noctalia msg panel-toggle control-center audio", repeat = false, submap = "reset" }
+"submap[panels],S" = { action = "spawn noctalia msg panel-toggle control-center system", repeat = false, submap = "reset" }
+"submap[panels],C" = { action = "spawn noctalia msg panel-toggle control-center calendar", repeat = false, submap = "reset" }
+"submap[panels],N" = { action = "spawn noctalia msg panel-toggle control-center notifications", repeat = false, submap = "reset" }
+"submap[panels],T" = { action = "spawn noctalia msg panel-toggle control-center network", repeat = false, submap = "reset" }
+"submap[panels],R" = { action = "spawn noctalia msg panel-toggle control-center power", repeat = false, submap = "reset" }
+"submap[panels],B" = { action = "spawn noctalia msg panel-toggle control-center bluetooth", repeat = false, submap = "reset" }
+"submap[panels],W" = { action = "spawn noctalia msg panel-toggle control-center weather", repeat = false, submap = "reset" }
+"submap[panels],Escape" = "submap reset"
+
+# "Mod" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false }

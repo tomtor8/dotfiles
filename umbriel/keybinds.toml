@@ -11,7 +11,7 @@
 "Alt+Tab" = "spawn noctalia msg window-switcher hold"
 "Mod+V" = "spawn noctalia msg panel-toggle clipboard"
 "Mod+Space" = { action = "spawn ~/Projects/fish/other/win-manager-actions.fish", repeat = false }
-"Mod+E" = { action = "spawn ~/.local/bin/strata", repeat = false }
+"Mod+E" = { action = "spawn luciole", repeat = false }
 "Mod+C" = { action = "spawn noctalia msg plugin oldirtty/color_picker:service all pick", repeat = false }
 "Mod+Alt+C" = { action = "spawn noctalia msg panel-toggle oldirtty/color_picker:panel", repeat = false }
 "Ctrl+Space" = { action = "spawn noctalia msg panel-toggle nightwatch75/file-search:panel", repeat = false }
@@ -43,10 +43,16 @@
 "Mod+Shift+J" = "window-move-or-workspace-down"
 "Mod+Shift+K" = "window-move-or-workspace-up"
 "Mod+Shift+L" = "window-move-or-output-right"
-# "Mod+Comma" = "window-consume-left"
-# "Mod+Period" = "window-consume-right"
 "Mod+BracketLeft" = "window-consume-or-expel-left"
 "Mod+BracketRight" = "window-consume-or-expel-right"
+
+# Stacking layout window positioning
+"Mod+Alt+1" = { action = "window-set-region top_left", repeat = false }
+"Mod+Alt+2" = { action = "window-set-region top_right", repeat = false }
+"Mod+Alt+3" = { action = "window-set-region bottom_right", repeat = false }
+"Mod+Alt+4" = { action = "window-set-region bottom_left", repeat = false }
+"Mod+Alt+5" = { action = "window-set-region top", repeat = false }
+"Mod+Alt+6" = { action = "window-set-region bottom", repeat = false }
 
 # Resizing
 "Mod+Minus" = "window-modify-primary-extent -0.1"
@@ -160,4 +166,3 @@
 "submap[panels],W" = { action = "spawn noctalia msg panel-toggle control-center weather", repeat = false, submap = "reset" }
 "submap[panels],Escape" = "submap reset"
 
-# "Mod" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false }

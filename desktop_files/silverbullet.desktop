@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=SilverBullet Toggle
+Exec=/home/tom/Code/shell/sb_toggle/silverbullet-toggle.fish
+Icon=/usr/share/icons/Papirus-Dark/24x24/apps/marknoto.svg
+Terminal=false

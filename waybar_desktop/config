@@ -1,0 +1,148 @@
+{
+    "reload_style_on_change": true,
+    "layer": "top",
+    "position": "bottom",
+    "spacing": 0,
+    //"height": 48,
+    "modules-left": [
+        "clock",
+        "niri/workspaces",
+    ],
+    "modules-center": [
+        "wlr/taskbar"
+    ],
+    "modules-right": [
+        "network",
+        "bluetooth",
+        "wireplumber",
+        "niri/language"
+    ],
+    "wlr/taskbar": {
+        "format": "{icon}",
+        "on-click": "activate",
+        "on-click-right": "close",
+        "icon-theme": "Papirus-Dark",
+        "icon-size": 18,
+        "tooltip-format": "{title}"
+    },
+    "niri/workspaces": {
+        "on-click": "activate",
+        "format": "{icon}",
+        "format-icons": {
+            "default": "",
+           // "1": "1",
+           // "2": "2",
+           // "3": "3",
+           // "4": "4",
+           // "5": "5",
+           // "6": "6",
+           // "7": "7",
+           // "8": "8",
+           // "9": "9",
+              "active": "",
+        }
+    },
+    "niri/window": {
+        "format": "{app_id}",
+        "max-length": 30,
+        "tooltip": true,
+        "rewrite": {
+        ".*\\.(.*)$": "$1"
+        }
+    },
+    "memory": {
+        "interval": 5,
+        "format": "󰍛 {}%",
+        "max-length": 10
+    },
+    "clock": {
+        "tooltip": false,
+        "tooltip-format": "{calendar}",
+        "format": "{:%H:%M}",
+        "format-alt": "{:%a  %H:%M  %d %b}"
+    },
+    "network": {
+        "format-wifi" : "{icon}",
+        "format-icons": ["󰤯","󰤟","󰤢","󰤥","󰤨"],
+        "format-ethernet": "󰀂",
+	"format-alt" : "󱛇",
+        "format-disconnected" : "󰖪",
+	"tooltip-format-wifi": "{icon}  {essid} ({signalStrength}%)",
+        "tooltip-format-ethernet": "󰀂  {ifname}\n⇣{bandwidthDownBytes}  ⇡{bandwidthUpBytes}",
+	"tooltip-format-disconnected": "Disconnected",
+	"nospacing": 1,
+    },
+    "bluetooth": {
+	    "format": " {status}",
+	    "format-connected": " {num_connections}",
+	    "format-on": "",
+	    "format-off": "",
+	    "format-disabled": "",
+	    "tooltip-format": "{controller_alias}\t{controller_address}\n\n{num_connections} connected",
+	    "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{num_connections} connected\n\n{device_enumerate}",
+	    "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+	    "tooltip-format-enumerate-connected-battery": "{device_alias}\t{device_address}\t{device_battery_percentage}%"
+    },
+    "wireplumber": {
+        "format": "{icon}",
+        "format-bluetooth": "󰂰",
+        "nospacing": 1,
+        "tooltip-format": "Volume : {volume}%",
+        "format-muted": "󰝟",
+        "format-icons": {
+            "headphone": "",
+            "default": ["󰖀","󰕾",""]
+        },
+        //"on-click": "swayosd-client --output-volume mute-toggle",
+        "scroll-step": 2
+    },
+    "custom/logo": {
+        "format": "  ",
+        "tooltip": false,
+        "on-click": "fuzzel &"
+    },
+    "battery": {
+        // on hp13 use BAT0, desktop omits this module
+        "bat": "BAT1",
+        "format": "{capacity}% {icon}",
+        "format-icons": {
+            "charging": [
+                "󰢜",
+                "󰂆",
+                "󰂇",
+                "󰂈",
+                "󰢝",
+                "󰂉",
+                "󰢞",
+                "󰂊",
+                "󰂋",
+                "󰂅"
+            ],
+            "default": [
+                "󰁺",
+                "󰁻",
+                "󰁼",
+                "󰁽",
+                "󰁾",
+                "󰁿",
+                "󰂀",
+                "󰂁",
+                "󰂂",
+                "󰁹"
+            ]
+        },
+        "format-full": "Charged  ",
+        "interval": 5,
+        "states": {
+            "warning": 20,
+            "critical": 10
+        },
+        "tooltip": false
+    },
+    "niri/language": {
+        "format": "{short}",
+        "tooltip": false,
+        "on-click": "niri msg action switch-layout next",
+        "on-click-right": "niri msg action switch-layout prev"
+    }
+}

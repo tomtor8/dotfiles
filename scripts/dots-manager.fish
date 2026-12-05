@@ -12,6 +12,7 @@ echo "==> Running dotfiles setup for host: $HOST"
 set -l links \
     "$DOTFILES/fish/config.fish:$HOME/.config/fish/config.fish" \
     "$DOTFILES/fish/functions:$HOME/.config/fish/functions" \
+    "$DOTFILES/fish/completions:$HOME/.config/fish/completions" \
     "$DOTFILES/bat/config:$HOME/.config/bat/config" \
     "$DOTFILES/btop/btop.conf:$HOME/.config/btop/btop.conf" \
     "$DOTFILES/fastfetch/config.jsonc:$HOME/.config/fastfetch/config.jsonc" \
@@ -23,7 +24,9 @@ set -l links \
     "$DOTFILES/gtk/gtk.css:$HOME/.config/gtk-4.0/gtk.css" \
     "$DOTFILES/gtk/settings.ini:$HOME/.config/gtk-3.0/settings.ini" \
     "$DOTFILES/gtk/settings.ini:$HOME/.config/gtk-4.0/settings.ini" \
-    "$DOTFILES/zathura/zathurarc:$HOME/.config/zathura/zathurarc"
+    "$DOTFILES/zathura/zathurarc:$HOME/.config/zathura/zathurarc" \
+    "$DOTFILES/starship/starship.toml:$HOME/.config/starship.toml" \
+    "$DOTFILES/umbriel/config.toml:$HOME/.config/umbriel/config.toml"
 
 for item in $links
     set -l parts (string split ":" $item)

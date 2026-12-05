@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=FastFetch
+Comment=Fastfetch system info
+Exec=foot -a fastfetch -e sh -c "fastfetch; read"
+Icon=utilities-system-monitor
+Terminal=false
+Categories=System;
+Keywords=info;system;
+StartupWMClass=fastfetch

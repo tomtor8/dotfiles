@@ -1,0 +1,132 @@
+/* Ayu Dark userChrome.css with Yellow Accent
+Based on the Ayu Dark color palette. */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --zen-colors-primary: #131721 !important; /* Ayu Surface 0 */
+    --zen-primary-color: #F9AF4F !important; /* Ayu Yellow Accent */
+    --zen-colors-secondary: #131721 !important; /* Ayu Surface 0 */
+    --zen-colors-tertiary: #0B0E14 !important; /* Ayu Crust/Darkest BG */
+    --zen-colors-border: #F9AF4F !important; /* Ayu Yellow Accent */
+    --toolbarbutton-icon-fill: #F9AF4F !important; /* Ayu Yellow Accent */
+    --lwt-text-color: #E6E1CF !important; /* Ayu Text */
+    --toolbar-field-color: #E6E1CF !important; /* Ayu Text */
+    --tab-selected-textcolor: #F9AF4F !important; /* Ayu Yellow Accent */
+    --toolbar-field-focus-color: #E6E1CF !important; /* Ayu Text */
+    --toolbar-color: #E6E1CF !important; /* Ayu Text */
+    --newtab-text-primary-color: #E6E1CF !important; /* Ayu Text */
+    --arrowpanel-color: #E6E1CF !important; /* Ayu Text */
+    --arrowpanel-background: #0F1419 !important; /* Ayu Base BG */
+    --sidebar-text-color: #E6E1CF !important; /* Ayu Text */
+    --lwt-sidebar-text-color: #E6E1CF !important; /* Ayu Text */
+    --lwt-sidebar-background-color: #0B0E14 !important; /* Ayu Crust/Darkest BG */
+    --toolbar-bgcolor: #131721 !important; /* Ayu Surface 0 */
+    --newtab-background-color: #0F1419 !important; /* Ayu Base BG */
+    --zen-themed-toolbar-bg: #0B0E14 !important; /* Ayu Crust/Darkest BG */
+    --zen-main-browser-background: #0B0E14 !important; /* Ayu Crust/Darkest BG */
+    --toolbox-bgcolor-inactive: #0B0E14 !important; /* Ayu Crust/Darkest BG */
+  }
+
+  #permissions-granted-icon {
+    color: #0B0E14 !important; /* Ayu Crust/Darkest BG */
+  }
+
+  .sidebar-placesTree {
+    background-color: #0F1419 !important; /* Ayu Base BG */
+  }
+
+  #zen-workspaces-button {
+    background-color: #0F1419 !important; /* Ayu Base BG */
+  }
+
+  #TabsToolbar {
+    background-color: #0B0E14 !important; /* Ayu Crust/Darkest BG */
+  }
+
+  .urlbar-background {
+    background-color: #0F1419 !important; /* Ayu Base BG */
+  }
+
+  .content-shortcuts {
+    background-color: #0F1419 !important; /* Ayu Base BG */
+    border-color: #F9AF4F !important; /* Ayu Yellow Accent */
+  }
+
+  .urlbarView-url {
+    color: #F9AF4F !important; /* Ayu Yellow Accent */
+  }
+
+  #zenEditBookmarkPanelFaviconContainer {
+    background: #0B0E14 !important; /* Ayu Crust/Darkest BG */
+  }
+
+  #zen-media-controls-toolbar {
+    & #zen-media-progress-bar {
+      &::-moz-range-track {
+        background: #131721 !important; /* Ayu Surface 0 */
+      }
+    }
+  }
+
+  toolbar .toolbarbutton-1 {
+    &:not([disabled]) {
+      &:is([open], [checked])
+        > :is(
+          .toolbarbutton-icon,
+          .toolbarbutton-text,
+          .toolbarbutton-badge-stack
+        ) {
+        fill: #0B0E14; /* Ayu Crust/Darkest BG */
+      }
+    }
+  }
+
+  /* Identity Colors (Ayu Dark equivalents) */
+  .identity-color-blue {
+    --identity-tab-color: #53bdfa !important; /* Ayu Blue */
+    --identity-icon-color: #53bdfa !important;
+  }
+
+  .identity-color-turquoise {
+    --identity-tab-color: #90e1c6 !important; /* Ayu Cyan */
+    --identity-icon-color: #90e1c6 !important;
+  }
+
+  .identity-color-green {
+    --identity-tab-color: #91b362 !important; /* Ayu Green */
+    --identity-icon-color: #91b362 !important;
+  }
+
+  .identity-color-yellow {
+    --identity-tab-color: #f9af4f !important; /* Ayu Yellow */
+    --identity-icon-color: #f9af4f !important;
+  }
+
+  .identity-color-orange {
+    --identity-tab-color: #ffb454 !important; /* Ayu Orange */
+    --identity-icon-color: #ffb454 !important;
+  }
+
+  .identity-color-red {
+    --identity-tab-color: #ea6c73 !important; /* Ayu Red */
+    --identity-icon-color: #ea6c73 !important;
+  }
+
+  .identity-color-pink {
+    --identity-tab-color: #fae994 !important; /* Lighter Ayu Tone */
+    --identity-icon-color: #fae994 !important;
+  }
+
+  .identity-color-purple {
+    --identity-tab-color: #9e75c7 !important; /* Ayu Purple */
+    --identity-icon-color: #9e75c7 !important;
+  }
+
+  hbox#titlebar {
+    background-color: #0B0E14 !important; /* Ayu Crust/Darkest BG */
+  }
+
+  #zen-appcontent-navbar-container {
+    background-color: #0B0E14 !important; /* Ayu Crust/Darkest BG */
+  }
+}

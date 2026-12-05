@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Unmount Samsung SSD 1 External Drive
+Comment=Safely unmount Samsung SSD external drive
+Exec=sh -c 'udisksctl unmount -b /dev/disk/by-uuid/F9FF-F8D2 && notify-send "Drive Unmounted" "Samsung SSD 1 external drive is successfully unmounted" -i drive-removable-media'
+Icon=/usr/share/icons/Papirus-Dark/24x24/apps/jockey.svg
+Terminal=false
+Categories=System;

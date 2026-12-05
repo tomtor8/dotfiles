@@ -1,0 +1,159 @@
+/* Nord userContent.css with Frost Accent
+Based on the Nord color palette. */
+
+@media (prefers-color-scheme: dark) {
+
+  /* Common variables affecting all pages */
+  @-moz-document url-prefix("about:") {
+    :root {
+      --in-content-page-color: #eceff4 !important; /* Nord 6 (Snow Storm) */
+      --color-accent-primary: #88c0d0 !important; /* Nord 8 (Frost Cyan) */
+      --color-accent-primary-hover: rgb(136, 192, 208) !important;
+      --color-accent-primary-active: rgb(129, 161, 193) !important;
+      background-color: #2e3440 !important; /* Nord 0 (Polar Night) */
+      --in-content-page-background: #2e3440 !important; /* Nord 0 */
+    }
+  }
+
+  /* Variables and styles specific to about:newtab and about:home */
+  @-moz-document url("about:newtab"), url("about:home") {
+
+    :root {
+      --newtab-background-color: #2e3440 !important; /* Nord 0 */
+      --newtab-background-color-secondary: #3b4252 !important; /* Nord 1 */
+      --newtab-element-hover-color: #3b4252 !important; /* Nord 1 */
+      --newtab-text-primary-color: #eceff4 !important; /* Nord 6 */
+      --newtab-wordmark-color: #eceff4 !important; /* Nord 6 */
+      --newtab-primary-action-background: #88c0d0 !important; /* Nord 8 */
+    }
+
+    .icon {
+      color: #88c0d0 !important; /* Nord 8 */
+    }
+
+    .search-wrapper .logo-and-wordmark .logo {
+      /* Note: You may want to look for a Nord-themed SVG logo if you have one locally */
+      background: url("zen-logo-nord.svg"), url("https://raw.githubusercontent.com/nordtheme/nord/main/src/assets/nord-logo.svg") no-repeat center !important;
+      display: inline-block !important;
+      height: 82px !important;
+      width: 82px !important;
+      background-size: 82px !important;
+    }
+
+    @media (max-width: 609px) {
+      .search-wrapper .logo-and-wordmark .logo {
+        background-size: 64px !important;
+        height: 64px !important;
+        width: 64px !important;
+      }
+    }
+
+    .card-outer:is(:hover, :focus, .active):not(.placeholder) .card-title {
+      color: #88c0d0 !important; /* Nord 8 */
+    }
+
+    .top-site-outer .search-topsite {
+      background-color: #88c0d0 !important; /* Nord 8 */
+    }
+
+    .compact-cards .card-outer .card-context .card-context-icon.icon-download {
+      fill: #a3be8c !important; /* Nord 14 (Green) */
+    }
+  }
+
+  /* Variables and styles specific to about:preferences */
+  @-moz-document url-prefix("about:preferences") {
+    :root {
+      --zen-colors-tertiary: #2e3440 !important; /* Nord 0 */
+      --in-content-text-color: #eceff4 !important; /* Nord 6 */
+      --link-color: #88c0d0 !important; /* Nord 8 */
+      --link-color-hover: rgb(136, 192, 208) !important;
+      --zen-colors-primary: #3b4252 !important; /* Nord 1 */
+      --in-content-box-background: #3b4252 !important; /* Nord 1 */
+      --zen-primary-color: #88c0d0 !important; /* Nord 8 */
+    }
+
+    groupbox , moz-card{
+      background: #2e3440 !important; /* Nord 0 */
+    }
+
+    button,
+    groupbox menulist {
+      background: #3b4252 !important; /* Nord 1 */
+      color: #eceff4 !important; /* Nord 6 */
+    }
+
+    .main-content {
+      background-color: #2e3440 !important; /* Nord 0 */
+    }
+
+    /* Identity Colors (Nord equivalents) */
+    .identity-color-blue {
+      --identity-tab-color: #81a1c1 !important; /* Nord 9 */
+      --identity-icon-color: #81a1c1 !important;
+    }
+
+    .identity-color-turquoise {
+      --identity-tab-color: #8fbcbb !important; /* Nord 7 */
+      --identity-icon-color: #8fbcbb !important;
+    }
+
+    .identity-color-green {
+      --identity-tab-color: #a3be8c !important; /* Nord 14 */
+      --identity-icon-color: #a3be8c !important;
+    }
+
+    .identity-color-yellow {
+      --identity-tab-color: #ebcb8b !important; /* Nord 13 */
+      --identity-icon-color: #ebcb8b !important;
+    }
+
+    .identity-color-orange {
+      --identity-tab-color: #d08770 !important; /* Nord 12 */
+      --identity-icon-color: #d08770 !important;
+    }
+
+    .identity-color-red {
+      --identity-tab-color: #bf616a !important; /* Nord 11 */
+      --identity-icon-color: #bf616a !important;
+    }
+
+    .identity-color-pink {
+      --identity-tab-color: #b48ead !important; /* Nord 15 */
+      --identity-icon-color: #b48ead !important;
+    }
+
+    .identity-color-purple {
+      --identity-tab-color: #b48ead !important; /* Nord 15 */
+      --identity-icon-color: #b48ead !important;
+    }
+  }
+
+  /* Variables and styles specific to about:addons */
+  @-moz-document url-prefix("about:addons") {
+    :root {
+      --zen-dark-color-mix-base: #2e3440 !important; /* Nord 0 */
+      --background-color-box: #3b4252 !important; /* Nord 1 */
+    }
+  }
+
+  /* Variables and styles specific to about:protections */
+  @-moz-document url-prefix("about:protections") {
+    :root {
+      --zen-primary-color: #2e3440 !important; /* Nord 0 */
+      --social-color: #b48ead !important; /* Nord 15 (Purple) */
+      --coockie-color: #8fbcbb !important; /* Nord 7 (Cyan) */
+      --fingerprinter-color: #ebcb8b !important; /* Nord 13 (Yellow) */
+      --cryptominer-color: #5e81ac !important; /* Nord 10 (Bright Blue) */
+      --tracker-color: #a3be8c !important; /* Nord 14 (Green) */
+      --in-content-primary-button-background-hover: rgb(76, 86, 106) !important; /* Nord 3 */
+      --in-content-primary-button-text-color-hover: #eceff4 !important; /* Nord 6 */
+      --in-content-primary-button-background: #434c5e !important; /* Nord 2 */
+      --in-content-primary-button-text-color: #eceff4 !important; /* Nord 6 */
+    }
+
+    .card {
+      background-color: #3b4252 !important; /* Nord 1 */
+    }
+  }
+}

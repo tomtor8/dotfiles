@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Neovim (Kitty)
+Comment=Open text files and scripts in Neovim inside a new Kitty terminal
+Exec=kitty nvim %f
+Icon=nvim
+Terminal=false
+Categories=Utility;TextEditor;
+MimeType=text/plain;text/x-shellscript;text/x-lua;text/x-script.phyton;

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Mount Klips Drive
+Comment=Safely mount the Klips pen drive
+Exec=sh -c 'udisksctl mount -b /dev/disk/by-uuid/E2CD-8BAD && notify-send "Drive Mounted" "Klips pen drive is ready at /run/media/$(whoami)/Klips" -i drive-removable-media'
+Icon=/usr/share/icons/Papirus-Dark/24x24/apps/jockey.svg
+Terminal=false
+Categories=System;

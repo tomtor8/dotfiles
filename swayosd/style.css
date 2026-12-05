@@ -1,0 +1,28 @@
+window {
+    background: rgba(15, 20, 25, 0.9); /* Ayu Background with slight transparency */
+    border-radius: 12px;
+    border: 2px solid #f29718; /* Ayu Mango Accent */
+}
+
+#container {
+    margin: 16px;
+}
+
+image {
+    color: #e6e1cf; /* Ayu Foreground */
+}
+
+progress, trough {
+    min-height: 6px;
+    border-radius: 999px;
+}
+
+/* The filled part of the bar */
+progress {
+    background: #b8cc52; /* Ayu Green */
+}
+
+/* The empty part of the bar */
+trough {
+    background: #253340; /* Ayu Selection/Gray */
+}

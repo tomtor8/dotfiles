@@ -1,0 +1,121 @@
+/* Ayu Dark userChrome.css with Yellow Accent
+Based on the Ayu Dark color palette. */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Default values */
+    --zen-border-radius: 7px;
+    /* Ayu Dark Gold/Orange Accent */
+    --zen-primary-color: #ffb454 !important;
+
+    --zen-background-opacity: 1;
+
+    /* Ayu Dark Palette Base */
+    --zen-branding-dark: #0f1419; /* Main editor bg */
+    --zen-branding-paper: #f3f4f5; /* Light variant fallback */
+
+    --zen-branding-bg: light-dark(
+      var(--zen-branding-paper),
+      var(--zen-branding-dark)
+    );
+    --zen-branding-bg-reverse: light-dark(
+      var(--zen-branding-dark),
+      var(--zen-branding-paper)
+    );
+
+    /** Zen colors are generated automatically from the primary color */
+    --zen-colors-primary: light-dark(
+      color-mix(in srgb, var(--zen-primary-color) 50%, black 50%),
+      color-mix(
+        in srgb,
+        var(--zen-primary-color) 20%,
+        var(--zen-branding-bg) 80%
+      )
+    );
+    --zen-colors-secondary: light-dark(
+      color-mix(in srgb, var(--zen-colors-primary) 20%, white 80%),
+      /* Secondary panels / sidebar container bg */
+        color-mix(in srgb, var(--zen-primary-color) 10%, #14191f 90%)
+    );
+    --zen-colors-tertiary: light-dark(
+      color-mix(in srgb, var(--zen-primary-color) 2%, white 98%),
+      color-mix(
+        in srgb,
+        var(--zen-primary-color) 1%,
+        var(--zen-branding-bg) 99%
+      )
+    );
+
+    --zen-colors-hover-bg: light-dark(
+      color-mix(in srgb, var(--zen-primary-color) 90%, white 10%),
+      color-mix(
+        in srgb,
+        var(--zen-primary-color) 15%,
+        var(--zen-branding-bg) 85%
+      )
+    );
+    --zen-colors-primary-foreground: light-dark(
+      var(--zen-branding-bg-reverse),
+      #bfbdb6 /* Ayu Dark crisp foreground text */
+    );
+    --zen-colors-border: light-dark(
+      color-mix(in srgb, var(--zen-colors-secondary) 50%, transparent),
+      #242930 /* Ayu Dark border color */
+    );
+    --zen-colors-border-contrast: light-dark(
+      color-mix(
+        in srgb,
+        var(--zen-colors-secondary) 10%,
+        rgba(181, 181, 181, 0.11) 90%
+      ),
+      color-mix(
+        in srgb,
+        var(--zen-colors-secondary) 10%,
+        rgba(255, 255, 255, 0.05) 95%
+      )
+    );
+
+    --zen-colors-input-bg: light-dark(
+      color-mix(
+        in srgb,
+        var(--zen-primary-color) 1%,
+        var(--zen-colors-tertiary) 99%
+      ),
+      #14191f
+    );
+
+    --zen-dialog-background: light-dark(#fafbff, #101418);
+    --zen-urlbar-background: light-dark(
+      color-mix(in srgb, var(--zen-primary-color) 3%, #f4f4f4 97%),
+      #14191f
+    );
+
+    --zen-secondary-btn-color: var(--zen-colors-primary-foreground);
+    --panel-separator-zap-gradient: none !important;
+
+    /* Custom overrides for the deep main canvas window */
+    --zen-main-browser-background: light-dark(
+      rgb(235, 235, 235),
+      #0f1419
+    ) !important;
+    --zen-main-browser-background-toolbar: var(
+      --zen-main-browser-background
+    ) !important;
+    --arrowpanel-background: light-dark(rgb(244, 244, 244), #14191f) !important;
+  }
+}
+
+#urlbar .urlbar-background,
+#urlbar-background {
+  background-color: #14191f !important;
+  border: 1px solid #242930 !important;
+  box-shadow: none !important;
+}
+
+/* Optional: Subtle accent glow when the URL bar is focused */
+#urlbar[focused="true"] .urlbar-background,
+#urlbar[focused="true"] #urlbar-background {
+  border-color: var(--zen-primary-color) !important;
+  box-shadow: 0 0 4px
+    color-mix(in srgb, var(--zen-primary-color) 30%, transparent) !important;
+}

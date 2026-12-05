@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Kew
+Comment=A modern terminal-based music player
+# Using the -a flag for Niri window rules
+Exec=foot -a kew -e kew
+# Generic name makes it portable across different icon themes
+Icon=multimedia-audio-player
+Terminal=false
+Categories=AudioVideo;Player;Audio;
+Keywords=music;player;kew;
+StartupWMClass=kew

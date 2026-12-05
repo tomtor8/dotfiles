@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Unmount Klips Drive
+Comment=Safely unmount the Klips pen drive
+Exec=sh -c 'udisksctl unmount -b /dev/disk/by-uuid/E2CD-8BAD && notify-send "Drive Unmounted" "Klips pen drive is successfully unmounted" -i drive-removable-media'
+Icon=/usr/share/icons/Papirus-Dark/24x24/apps/jockey.svg
+Terminal=false
+Categories=System;

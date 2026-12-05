@@ -1,0 +1,132 @@
+/* Nord userChrome.css with Frost Accent
+Based on the Nord color palette. */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --zen-colors-primary: #3b4252 !important; /* Nord 1 (Polar Night) */
+    --zen-primary-color: #88c0d0 !important; /* Nord 8 (Frost Cyan Accent) */
+    --zen-colors-secondary: #3b4252 !important; /* Nord 1 */
+    --zen-colors-tertiary: #2e3440 !important; /* Nord 0 (Darkest BG) */
+    --zen-colors-border: #88c0d0 !important; /* Nord 8 Accent */
+    --toolbarbutton-icon-fill: #88c0d0 !important; /* Nord 8 Accent */
+    --lwt-text-color: #eceff4 !important; /* Nord 6 (Snow Storm) */
+    --toolbar-field-color: #eceff4 !important; /* Nord 6 */
+    --tab-selected-textcolor: #88c0d0 !important; /* Nord 8 Accent */
+    --toolbar-field-focus-color: #eceff4 !important; /* Nord 6 */
+    --toolbar-color: #eceff4 !important; /* Nord 6 */
+    --newtab-text-primary-color: #eceff4 !important; /* Nord 6 */
+    --arrowpanel-color: #eceff4 !important; /* Nord 6 */
+    --arrowpanel-background: #2e3440 !important; /* Nord 0 */
+    --sidebar-text-color: #eceff4 !important; /* Nord 6 */
+    --lwt-sidebar-text-color: #eceff4 !important; /* Nord 6 */
+    --lwt-sidebar-background-color: #2e3440 !important; /* Nord 0 */
+    --toolbar-bgcolor: #3b4252 !important; /* Nord 1 */
+    --newtab-background-color: #2e3440 !important; /* Nord 0 */
+    --zen-themed-toolbar-bg: #2e3440 !important; /* Nord 0 */
+    --zen-main-browser-background: #2e3440 !important; /* Nord 0 */
+    --toolbox-bgcolor-inactive: #2e3440 !important; /* Nord 0 */
+  }
+
+  #permissions-granted-icon {
+    color: #2e3440 !important; /* Nord 0 */
+  }
+
+  .sidebar-placesTree {
+    background-color: #2e3440 !important; /* Nord 0 */
+  }
+
+  #zen-workspaces-button {
+    background-color: #2e3440 !important; /* Nord 0 */
+  }
+
+  #TabsToolbar {
+    background-color: #2e3440 !important; /* Nord 0 */
+  }
+
+  .urlbar-background {
+    background-color: #3b4252 !important; /* Nord 1 */
+  }
+
+  .content-shortcuts {
+    background-color: #3b4252 !important; /* Nord 1 */
+    border-color: #88c0d0 !important; /* Nord 8 Accent */
+  }
+
+  .urlbarView-url {
+    color: #88c0d0 !important; /* Nord 8 Accent */
+  }
+
+  #zenEditBookmarkPanelFaviconContainer {
+    background: #2e3440 !important; /* Nord 0 */
+  }
+
+  #zen-media-controls-toolbar {
+    & #zen-media-progress-bar {
+      &::-moz-range-track {
+        background: #3b4252 !important; /* Nord 1 */
+      }
+    }
+  }
+
+  toolbar .toolbarbutton-1 {
+    &:not([disabled]) {
+      &:is([open], [checked])
+        > :is(
+          .toolbarbutton-icon,
+          .toolbarbutton-text,
+          .toolbarbutton-badge-stack
+        ) {
+        fill: #2e3440; /* Nord 0 */
+      }
+    }
+  }
+
+  /* Identity Colors (Nord equivalents) */
+  .identity-color-blue {
+    --identity-tab-color: #81a1c1 !important; /* Nord 9 */
+    --identity-icon-color: #81a1c1 !important;
+  }
+
+  .identity-color-turquoise {
+    --identity-tab-color: #8fbcbb !important; /* Nord 7 */
+    --identity-icon-color: #8fbcbb !important;
+  }
+
+  .identity-color-green {
+    --identity-tab-color: #a3be8c !important; /* Nord 14 */
+    --identity-icon-color: #a3be8c !important;
+  }
+
+  .identity-color-yellow {
+    --identity-tab-color: #ebcb8b !important; /* Nord 13 */
+    --identity-icon-color: #ebcb8b !important;
+  }
+
+  .identity-color-orange {
+    --identity-tab-color: #d08770 !important; /* Nord 12 */
+    --identity-icon-color: #d08770 !important;
+  }
+
+  .identity-color-red {
+    --identity-tab-color: #bf616a !important; /* Nord 11 */
+    --identity-icon-color: #bf616a !important;
+  }
+
+  .identity-color-pink {
+    --identity-tab-color: #b48ead !important; /* Nord 15 (Purple/Pink) */
+    --identity-icon-color: #b48ead !important;
+  }
+
+  .identity-color-purple {
+    --identity-tab-color: #b48ead !important; /* Nord 15 */
+    --identity-icon-color: #b48ead !important;
+  }
+
+  hbox#titlebar {
+    background-color: #2e3440 !important; /* Nord 0 */
+  }
+
+  #zen-appcontent-navbar-container {
+    background-color: #2e3440 !important; /* Nord 0 */
+  }
+}

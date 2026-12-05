@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Yazi (Foot)
+Comment=Open directories in Yazi file manager inside a new Foot terminal
+Exec=foot sh -c 'yazi "$1"' _ %f
+Icon=yazi
+Terminal=false
+Categories=Utility;FileTools;FileManager;
+MimeType=inode/directory;

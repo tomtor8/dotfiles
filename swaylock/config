@@ -1,0 +1,52 @@
+daemonize
+ignore-empty-password
+show-failed-attempts
+indicator-idle-visible
+indicator-caps-lock
+
+image=/home/tom/Code/dotfiles/pics/Dark_Nature.png
+
+indicator-radius=160
+indicator-thickness=60
+
+font=Exo
+font-size=50
+
+# Ayu Dark Foreground (fg)
+text-color=e6e1cf
+text-caps-lock-color=00000000
+text-ver-color=00000000
+text-wrong-color=00000000
+text-clear-color=e6e1cf
+
+# Background/Separator (using Ayu Dark 'bg')
+color=0f1419
+separator-color=00000000
+
+# Key Press Highlights
+# Using Ayu Blue for standard typing and Mango for Caps Lock
+key-hl-color=ffb454
+bs-hl-color=b3b1ad
+caps-lock-key-hl-color=f29718
+caps-lock-bs-hl-color=f29718
+layout-bg-color=00000000
+layout-text-color=e6e1cf
+# Inside Indicator (Keeping transparent per your original style)
+inside-color=00000000
+inside-clear-color=00000000
+inside-caps-lock-color=00000000
+inside-ver-color=00000000
+inside-wrong-color=00000000
+line-uses-inside
+
+# Ring Colors
+# idle/typing: selection_bg (#253340)
+# clear: yellow (#ffb454)
+# caps-lock: orange (#ff8f40)
+# ver (verifying): cyan (#95e6cb)
+# wrong: red (#ff3333)
+ring-color=0f1419
+ring-clear-color=00000000
+ring-caps-lock-color=ff8f40
+ring-ver-color=00000000
+ring-wrong-color=f07178

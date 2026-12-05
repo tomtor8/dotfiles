@@ -1,0 +1,177 @@
+* {
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  font-family: Exo;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+window#waybar {
+  /* background-color: #1e1e2e; */ /* Mocha Base */
+  background-color: rgba(30, 30, 46, 1.0);
+  transition-property: background-color;
+  transition-duration: 0.5s;
+  /* border: 1px solid white; */
+}
+
+window#waybar.hidden {
+  opacity: 0.5;
+}
+
+#workspaces {
+  background-color: transparent;
+  border-radius: 4px;
+  margin: 3px 3px;
+  padding: 7px 12px;
+}
+
+#workspaces button {
+  all: initial;
+  /* Remove GTK theme values (waybar #1351) */
+  min-width: 0;
+  /* Fix weird spacing in materia (waybar #450) */
+  /* box-shadow: inset 0 -3px transparent; */
+  /* Use box-shadow instead of border so the text isn't offset */
+  padding: 0px 12px;
+  margin: 3px 1px;
+  border-radius: 2px;
+  background-color: #585b70; /* Mocha Surface2 */
+  color: #cdd6f4;            /* Mocha Text */
+  font-weight: bold;
+  transition-property: background-color, color;
+  transition-duration: 0.4s;
+}
+
+/* #workspaces button:first-child { */
+/*   border-radius: 4px 0px 0px 4px; */
+/* } */
+/**/
+/* #workspaces button:last-child { */
+/*   border-radius: 0px 4px 4px 0px; */
+/* } */
+
+#workspaces button.active {
+  color: #1e1e2e;            /* Mocha Base */
+  background-color: #cba6f7; /* Mocha Mauve */
+}
+
+#workspaces button:hover {
+  box-shadow: inherit;
+  text-shadow: inherit;
+  color: #1e1e2e;            /* Mocha Base */
+  background-color: #cdd6f4; /* Mocha Text */
+}
+
+#workspaces button.empty {
+  background-color: #313244; /* Mocha Surface0 */
+  font-weight: normal;
+}
+
+#workspaces button.empty:hover {
+  background-color: #cdd6f4; /* Mocha Text */
+  color: #1e1e2e;            /* Mocha Base */
+}
+
+#bluetooth,
+#memory,
+#language,
+#battery,
+#wireplumber,
+#network,
+#taskbar,
+#clock {
+  border-radius: 4px;
+  margin: 6px 3px;
+  padding: 3px 12px;
+  background-color: transparent;
+  color: #cdd6f4;            /* Mocha Text */
+  border: 1.5px solid #313244; /* Mocha Surface0 */
+}
+
+#taskbar {
+  border: none;
+}
+
+#language {
+  margin-right: 6px;
+}
+
+#battery.warning,
+#battery.critical,
+#battery.urgent {
+  border: 1px dashed rgba(243, 139, 168, 0.7); /* Mocha Red */
+}
+
+#battery.charging {
+  border: 1px dashed rgba(166, 227, 161, 0.7); /* Mocha Green */
+  /* color: #1e1e2e; */
+}
+
+#bluetooth {
+  color: #585b70; /* Mocha Surface2 */
+}
+
+#bluetooth.connected {
+  color: #cdd6f4; /* Mocha Text */
+}
+
+#bluetooth.disconnected,
+#bluetooth.disabled,
+#bluetooth.off {
+  padding: 0;
+  margin: 0;
+  background: none;
+}
+
+#network {
+  padding-right: 17px;
+}
+
+#clock {
+  font-weight: bold;
+}
+
+#taskbar button {
+  border-radius: 4px;
+  /* Define a transparent version of the shadow layers here */
+  box-shadow: 
+      0px 0px 0px 0px rgba(255, 255, 255, 0),
+      0px 0px 0px 0px rgba(203, 166, 247, 0), 
+      0px 0px 0px 0px rgba(203, 166, 247, 0);
+  
+  transition-property: background-color, box-shadow;
+  transition-duration: 0.6s; /* Increased slightly for a "softer" feel */
+  transition-timing-function: ease-out; /* Makes the start feel snappier but the end feel smoother */
+}
+
+#taskbar button:hover {
+  background-color: rgba(30, 30, 46, 0.4); /* Mocha Base */
+}
+
+#taskbar button.active {
+  background-color: rgba(30, 30, 46, 0.6); /* Mocha Base */
+  box-shadow: 
+      0px 2px 0px 0px rgba(255, 255, 255, 0.4),
+      0px 1px 1px 0px rgba(203, 166, 247, 0.6),  /* Mocha Mauve */
+      0px 0px 5px 2px rgba(203, 166, 247, 0.3); /* Mocha Mauve */
+}
+
+#taskbar.empty {
+    background-color: transparent;
+    border: transparent;
+}
+
+tooltip {
+  border-radius: 4px;
+  padding: 15px;
+  /* background-color: #11111b; */ /* Mocha Mantle */
+  background-color: rgba(30, 30, 46, 1.0); /* Mocha Base */
+  border: 1.5px solid #313244; /* Mocha Surface0 */
+}
+
+tooltip label {
+  padding: 5px;
+  /* background-color: #11111b; */
+  background: none;
+}

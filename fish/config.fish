@@ -85,8 +85,6 @@ if status is-interactive
     abbr -a tree_custom_level --regex "tree\d+" --function custom_tree
 
     # SYNC RCLONE
-    abbr -a dotfiles-down 'rclone sync pcloud:backup_linux/dotfiles ~/Code/dotfiles -v -i'
-    abbr -a dotfiles-up 'rclone sync ~/Code/dotfiles pcloud:backup_linux/dotfiles -v -i'
     abbr -a templates-down 'rclone sync pcloud:backup_linux/templates ~/Templates -v -i'
     abbr -a templates-up 'rclone sync ~/Templates pcloud:backup_linux/templates -v -i'
 

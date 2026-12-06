@@ -1,0 +1,377 @@
+binds {
+    // [[ System & Overview ]] {{{1
+    // Toggle Status Bar
+    Mod+Ctrl+B hotkey-overlay-title="Toggle status bar Noctalia" {
+        spawn "noctalia" "msg" "bar-toggle"
+    }
+    Mod+Ctrl+E hotkey-overlay-title="Logout or quit" {
+        quit
+    }
+    Mod+Shift+P {
+        power-off-monitors
+    }
+    Mod+Shift+Slash {
+        show-hotkey-overlay
+    }
+    Mod+Tab repeat=false {
+        toggle-overview
+    }
+    Mod+V hotkey-overlay-title="Clipboard history" {
+        spawn "noctalia" "msg" "panel-toggle" "clipboard"
+    }
+    Alt+Tab {
+        spawn "noctalia" "msg" "window-switcher"
+    }
+    // [[ Sizing & Layout ]] {{{1
+    Mod+A {
+        fullscreen-window
+    }
+    Mod+Alt+M {
+        maximize-window-to-edges
+    }
+    Mod+Alt+R {
+        switch-preset-column-width
+    }
+    Mod+Alt+W {
+        expand-column-to-available-width
+    }
+    Mod+Ctrl+R {
+        reset-window-height
+    }
+    Mod+Equal hotkey-overlay-title="Increase column width" {
+        set-column-width "+10%"
+    }
+    Mod+F {
+        toggle-window-floating
+    }
+    Mod+Minus hotkey-overlay-title="Decrease column width" {
+        set-column-width "-10%"
+    }
+    Mod+Q repeat=false {
+        close-window
+    }
+    Mod+Shift+C {
+        center-column
+    }
+    Mod+Shift+Equal hotkey-overlay-title="Increase window height" {
+        set-window-height "+10%"
+    }
+    Mod+Shift+Minus hotkey-overlay-title="Decrease window height" {
+        set-window-height "-10%"
+    }
+    Mod+Shift+M {
+        maximize-column
+    }
+    Mod+Shift+R {
+        switch-preset-window-height
+    }
+    Mod+Shift+V {
+        switch-focus-between-floating-and-tiling
+    }
+    Mod+T {
+        toggle-column-tabbed-display
+    }
+    // [[ Focus || Move Windows & Columns ]] {{{1
+    // Consume || Expell
+    Mod+BracketLeft {
+        consume-or-expel-window-left
+    }
+    Mod+BracketRight {
+        consume-or-expel-window-right
+    }
+    Mod+Comma {
+        consume-window-into-column
+    }
+    Mod+Period {
+        expel-window-from-column
+    }
+    // Focus
+    Mod+Ctrl+Left {
+        focus-monitor-left
+    }
+    Mod+Ctrl+Right {
+        focus-monitor-right
+    }
+    Mod+Down {
+        focus-window-or-workspace-down
+    }
+    Mod+End {
+        focus-column-last
+    }
+    Mod+H {
+        focus-column-or-monitor-left
+    }
+    Mod+Home {
+        focus-column-first
+    }
+    Mod+J {
+        focus-window-or-workspace-down
+    }
+    Mod+K {
+        focus-window-or-workspace-up
+    }
+    Mod+Left {
+        focus-column-or-monitor-left
+    }
+    Mod+L {
+        focus-column-or-monitor-right
+    }
+    Mod+Right {
+        focus-column-or-monitor-right
+    }
+    Mod+Up {
+        focus-window-or-workspace-up
+    }
+    // Move
+    Mod+Ctrl+Shift+Left {
+        move-column-to-monitor-left
+    }
+    Mod+Ctrl+Shift+Right {
+        move-column-to-monitor-right
+    }
+    Mod+Shift+End {
+        move-column-to-last
+    }
+    Mod+Shift+H {
+        move-column-left-or-to-monitor-left
+    }
+    Mod+Shift+Home {
+        move-column-to-first
+    }
+    Mod+Shift+J {
+        move-window-down-or-to-workspace-down
+    }
+    Mod+Shift+K {
+        move-window-up-or-to-workspace-up
+    }
+    Mod+Shift+Left {
+        move-column-left-or-to-monitor-left
+    }
+    Mod+Shift+L {
+        move-column-right-or-to-monitor-right
+    }
+    Mod+Shift+Right {
+        move-column-right-or-to-monitor-right
+    }
+    // [[ Workspace Management & Navigation ]] {{{1
+    // Focus || Move Workspace
+    Ctrl+Down {
+        focus-workspace-down
+    }
+    Ctrl+Up {
+        focus-workspace-up
+    }
+    Mod+Shift+Down {
+        move-workspace-down
+    }
+    Mod+Shift+Up {
+        move-workspace-up
+    }
+    // Focus Numbered Workspace
+    Ctrl+1 {
+        focus-workspace 1
+    }
+    Ctrl+2 {
+        focus-workspace 2
+    }
+    Ctrl+3 {
+        focus-workspace 3
+    }
+    Ctrl+4 {
+        focus-workspace 4
+    }
+    Ctrl+5 {
+        focus-workspace 5
+    }
+    Ctrl+6 {
+        focus-workspace 6
+    }
+    Ctrl+7 {
+        focus-workspace 7
+    }
+    Ctrl+8 {
+        focus-workspace 8
+    }
+    // Move to Numbered Workspace
+    Ctrl+Shift+1 {
+        move-window-to-workspace 1
+    }
+    Ctrl+Shift+2 {
+        move-window-to-workspace 2
+    }
+    Ctrl+Shift+3 {
+        move-window-to-workspace 3
+    }
+    Ctrl+Shift+4 {
+        move-window-to-workspace 4
+    }
+    Ctrl+Shift+5 {
+        move-window-to-workspace 5
+    }
+    Ctrl+Shift+6 {
+        move-window-to-workspace 6
+    }
+    Ctrl+Shift+7 {
+        move-window-to-workspace 7
+    }
+    Ctrl+Shift+8 {
+        move-window-to-workspace 8
+    }
+    // Move to Numbered Workspace Silently
+    Ctrl+Shift+Alt+1 {
+        move-window-to-workspace 1 focus=false
+    }
+    Ctrl+Shift+Alt+2 {
+        move-window-to-workspace 2 focus=false
+    }
+    Ctrl+Shift+Alt+3 {
+        move-window-to-workspace 3 focus=false
+    }
+    Ctrl+Shift+Alt+4 {
+        move-window-to-workspace 4 focus=false
+    }
+    Ctrl+Shift+Alt+5 {
+        move-window-to-workspace 5 focus=false
+    }
+    Ctrl+Shift+Alt+6 {
+        move-window-to-workspace 6 focus=false
+    }
+    Ctrl+Shift+Alt+7 {
+        move-window-to-workspace 7 focus=false
+    }
+    Ctrl+Shift+Alt+8 {
+        move-window-to-workspace 8 focus=false
+    }
+    // [[ Screenshots ]] {{{1
+    Mod+D {
+        screenshot-screen
+    }
+    Mod+I hotkey-overlay-title="OCR screenshot without newlines" {
+        spawn "/home/tom/Code/shell/ocr_screenshot_in_clipboard/ocr-screenshot-in-clipboard.fish" "--strip-newlines"
+    }
+    Mod+O hotkey-overlay-title="OCR screenshot with newlines" {
+        spawn "/home/tom/Code/shell/ocr_screenshot_in_clipboard/ocr-screenshot-in-clipboard.fish"
+    }
+    Mod+R hotkey-overlay-title="Screenshot region" {
+        screenshot
+    }
+    Mod+W {
+        screenshot-window
+    }
+    Mod+Ctrl+Alt+D hotkey-overlay-title="Anotate Screen Screenshot" {
+        spawn "fish" "-c" "grim - | satty -f - --copy-command wl-copy -o '~/Pictures/Screenshots/annotated-%Y%m%d-%H%M%S.png'"
+    }
+    Mod+Ctrl+Alt+R hotkey-overlay-title="Anotate Region Screenshot" {
+        spawn "fish" "-c" "grim -g (slurp -d) - | satty -f - --copy-command wl-copy -o '~/Pictures/Screenshots/annotated-%Y%m%d-%H%M%S.png'"
+    }
+    // [[ Keyboard Layouts ]] {{{1
+    Mod+Ctrl+J hotkey-overlay-title="Switch keyboard layout to US" {
+        switch-layout "0"
+    }
+    Mod+Ctrl+K hotkey-overlay-title="Switch keyboard layout to SK" {
+        switch-layout "1"
+    }
+    Mod+Ctrl+L hotkey-overlay-title="Switch keyboard layout to ES" {
+        switch-layout "2"
+    }
+    // [[ Mouse Wheel Navigation ]] {{{1
+    Ctrl+WheelScrollDown cooldown-ms=150 {
+        focus-workspace-down
+    }
+    Ctrl+WheelScrollUp cooldown-ms=150 {
+        focus-workspace-up
+    }
+    Ctrl+WheelScrollRight {
+        focus-column-right
+    }
+    Ctrl+WheelScrollLeft {
+        focus-column-left
+    }
+    // [[ Apps & Scripts ]] {{{1
+    // Apps
+    // Alt+Space hotkey-overlay-title="Fuzzel App Launcher" { spawn "fuzzel" "--hide-prompt"; }
+    Alt+Space hotkey-overlay-title="Noctalia App Launcher" {
+        spawn "noctalia" "msg" "panel-toggle" "launcher"
+    }
+    Mod+Space hotkey-overlay-title="Niri Commands" {
+        spawn "/home/tom/Code/lua/fuzzel_scripts/niri-commands-noctalia.lua"
+    }
+    // Alt+Space hotkey-overlay-title="DMS App Launcher" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
+    Ctrl+Alt+Space hotkey-overlay-title="FSearch" {
+        spawn "env" "GDK_DPI_SCALE=1.2" "fsearch" "--new-window"
+    }
+    Ctrl+Space hotkey-overlay-title="File Search Noctalia" {
+        spawn "noctalia" "msg" "panel-toggle" "nightwatch75/file-search:panel"
+    }
+    Mod+E hotkey-overlay-title="Nautilus file manager" {
+        spawn "nautilus"
+    }
+    // Noctalia Notes plugin
+    Mod+N hotkey-overlay-title="Noctalia notes" {
+        spawn "noctalia" "msg" "panel-toggle" "noctalia/notes:panel"
+    }
+    Mod+Return hotkey-overlay-title="Foot terminal" {
+        spawn "foot"
+    }
+    Mod+U hotkey-overlay-title="Web browser zen" {
+        spawn "/home/tom/.local/bin/zen"
+    }
+    // Scripts
+    Mod+B hotkey-overlay-title="Niri keybindings" {
+        spawn "/home/tom/Code/lua/fuzzel_scripts/niri-keys.lua"
+    }
+    Mod+C hotkey-overlay-title="Color picker" {
+        spawn "/home/tom/Code/lua/fuzzel_scripts/color-picker-niri.lua"
+    }
+    Mod+G hotkey-overlay-title="Buku web bookmarks" {
+        spawn "/home/tom/Code/shell/buku_fuzzel/buku-fuzzel.fish"
+    }
+    Mod+M hotkey-overlay-title="Find music" {
+        spawn "/home/tom/Code/lua/fuzzel_scripts/find-music-kew.lua"
+    }
+    Mod+P hotkey-overlay-title="Find files" {
+        spawn "/home/tom/Code/lua/fuzzel_scripts/find-files2.lua"
+    }
+    Mod+S hotkey-overlay-title="Snippet picker" {
+        spawn "/home/tom/Code/lua/fuzzel_scripts/snippet-picker.lua"
+    }
+    // Powermenu
+    Mod+X hotkey-overlay-title="Power menu" {
+        spawn "noctalia" "msg" "panel-toggle" "session"
+    }
+    // TTS GB voices are en-GB-SoniaNeural or en-GB-RyanNeural
+    Mod+Y hotkey-overlay-title="Text to speech UK" {
+        spawn "fish" "-c" "edge-playback --text (wl-paste | string collect) -v en-GB-RyanNeural || notify-send 'TTS Error'"
+    }
+    Mod+Alt+Y hotkey-overlay-title="Text to speech ES" {
+        spawn "fish" "-c" "edge-playback --text (wl-paste | string collect) -v es-MX-JorgeNeural || notify-send 'TTS Error'"
+    }
+    Mod+Alt+T hotkey-overlay-title="Translate copied text" {
+        spawn "fish" "-c" "wayland_translate"
+    }
+    // [[ Audio & Brightness Controls ]] {{{1
+    XF86AudioLowerVolume {
+        spawn "noctalia" "msg" "volume-down"
+    }
+    XF86AudioRaiseVolume {
+        spawn "noctalia" "msg" "volume-up"
+    }
+    XF86AudioMute {
+        spawn "noctalia" "msg" "volume-mute"
+    }
+    XF86MonBrightnessDown {
+        spawn "noctalia" "msg" "brightness-down * 5"
+    }
+    XF86MonBrightnessUp {
+        spawn "noctalia" "msg" "brightness-up * 5"
+    }
+    XF86AudioNext {
+        spawn "noctalia" "msg" "media" "next"
+    }
+    XF86AudioPrev {
+        spawn "noctalia" "msg" "media" "previous"
+    }
+    XF86AudioPlay {
+        spawn "noctalia" "msg" "media" "toggle"
+    }
+}

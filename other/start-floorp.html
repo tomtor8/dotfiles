@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>New Tab</title>
+    <style>
+      :root {
+        --bg: #0f1419;
+        --accent: #ffb454;
+        --fg: #e6e1cf;
+        --ui: #5c6773; /* Muted gray for descriptions */
+      }
+
+      body {
+        background-color: var(--bg);
+        color: var(--fg);
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: "Lexend", "Segoe UI", sans-serif;
+        overflow: hidden;
+      }
+
+      .hero {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      h1 {
+        color: var(--accent);
+        font-size: 3rem;
+        font-weight: 200;
+        letter-spacing: 0.6rem;
+        text-transform: uppercase;
+        /* Add these two lines */
+        display: inline-block;
+        animation:
+          fadeIn 3s ease-out forwards,
+          expand 2.5s ease-in-out infinite alternate;
+      }
+
+      .dashboard {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4rem;
+        animation: fadeIn 3s ease-out forwards;
+        max-width: 800px;
+      }
+
+      .section-title {
+        color: var(--ui);
+        text-transform: uppercase;
+        font-size: 1rem;
+        letter-spacing: 0.2rem;
+        margin-bottom: 1rem;
+        border-bottom: 1px solid var(--ui);
+        padding-bottom: 0.5rem;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 0.5rem 1.5rem;
+        align-items: center;
+      }
+
+      kbd {
+        color: var(--accent);
+        font-family: "JetBrainsMono Nerd Font", monospace;
+        font-size: 1rem;
+      }
+
+      .desc {
+        color: var(--fg);
+        font-size: 0.9rem;
+        opacity: 0.8;
+      }
+
+      a {
+        color: var(--fg);
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+
+      a:hover {
+        color: var(--accent);
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes expand {
+        from {
+          letter-spacing: 0.5rem;
+          filter: blur(0px);
+        }
+        to {
+          letter-spacing: 0.8rem;
+          filter: blur(1px);
+          opacity: 0.8;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <h1>FLOORP</h1>
+    </div>
+
+    <div class="dashboard">
+      <div>
+        <div class="section-title">Quick Links</div>
+        <div class="grid">
+          <span>→</span>
+          <a href="https://drive.google.com/drive/home">gDrive</a>
+          <span>→</span> <a href="https://gemini.google.com/app">Gemini</a>
+          <span>→</span>
+          <a href="https://my.pcloud.com//#/filemanager">pCloud</a>
+          <span>→</span>
+          <a href="https://app.rocketlanguages.com/members/courses">Rocket</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="section-title">Local Files</div>
+        <div class="grid">
+          <span>→</span>
+          <a
+            href="file:///home/tom/Projects/mdbooks/linux/book/index.html"
+            >Linux Notes</a
+          >
+          <span>→</span>
+          <a
+            href="file:///home/tom/Projects/mdbooks/path/book/index.html"
+            >Pathology Notes</a
+          >
+          <span>→</span>
+          <a
+            href="file:///home/tom/Projects/mdbooks/spanish_grammar/book/index.html"
+            >Spanish Grammar</a
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

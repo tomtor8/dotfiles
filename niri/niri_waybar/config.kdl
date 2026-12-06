@@ -1,0 +1,303 @@
+// === STARTUP AND BASIC CONFIG ===
+spawn-at-startup "wl-paste" "--watch" "cliphist" "store"
+// install mate-polkit via sudo pacman -S mate-polkit
+spawn-at-startup "/usr/lib/mate-polkit/polkit-mate-authentication-agent-1"
+spawn-at-startup "swaybg" "-i" "/home/tom/Code/dotfiles/pics/Dark_Nature.png"
+// spawn-sh-at-startup "sleep 3; foot --app-id=fastfetch -e sh -c 'fastfetch; read'"
+// waybar and mako can be launched using systemd, but are not
+spawn-at-startup "waybar"
+spawn-at-startup "mako"
+spawn-at-startup "swayidle" "-w"
+spawn-at-startup "swayosd-server"
+environment {
+    XDG_CURRENT_DESKTOP "niri"
+    // following three variables only for manual DMS installation
+    ELECTRON_OZONE_PLATFORM_HINT "auto"
+}
+hotkey-overlay {
+    skip-at-startup
+}
+prefer-no-csd
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+gestures {
+    hot-corners {
+        off
+    }
+}
+// === INPUT DEVICES ===
+input {
+    keyboard {
+        xkb {
+            // only four layouts are supported
+            layout "us, sk, es"
+            // russian phonetic variant
+            // variant ",,,phonetic"
+            // right ALT is compose key
+            // CAPSlock is turned to ESC
+            // shifts toggle language side matters left right or right left
+            options "grp:shifts_toggle,compose_ralt,caps:escape"
+        }
+        numlock
+    }
+    touchpad {
+        tap
+        natural-scroll
+    }
+}
+// === CURSOR ===
+cursor {
+    xcursor-theme "Bibata-Modern-Ice"
+    xcursor-size 28
+    hide-when-typing
+}
+// === MONITORS ===
+// need to enable HDMI ULTRA HD Deep Color in 
+// LG monitor settings menu - picture - picture adjust
+// output "HDMI-A-1" {
+//     mode "3840x2160@60.000"
+//     scale 1.5
+// }
+output "DP-1" {
+    mode "3840x2160@59.997"
+    scale 1.4
+    position x=0 y=0
+}
+// === LAYOUT ===
+layout {
+    tab-indicator {
+        width 10
+        gap -15
+        gaps-between-tabs 4
+        length total-proportion=0.2
+        position "bottom"
+        place-within-column
+        corner-radius 4
+    }
+    gaps 10
+    always-center-single-column
+    center-focused-column "never"
+    preset-column-widths {
+        proportion 0.3
+        proportion 0.5
+        proportion 0.7
+    }
+    default-column-width {
+        proportion 0.5
+    }
+}
+// === LAYER RULES ===
+layer-rule {
+    match namespace="^wallpaper$"
+    place-within-backdrop true
+}
+overview {
+    zoom 0.4
+    workspace-shadow {
+        off
+    }
+}
+layer-rule {
+    match namespace="^waybar$"
+    background-effect {
+        blur true
+    }
+    popups {
+        geometry-corner-radius 6
+        background-effect {
+            blur true
+        }
+    }
+ // geometry-corner-radius 10
+}
+// fuzzel blur
+layer-rule {
+    match namespace="^launcher$"
+    shadow {
+        on
+        softness 30
+        spread 12
+        offset x=0 y=8
+        draw-behind-window true
+        color "#000000C0"
+    }
+    background-effect {
+        xray false
+        blur true
+    }
+ // geometry-corner-radius 10
+}
+// === ANIMATIONS ===
+animations {
+    workspace-switch {
+        spring damping-ratio=0.8 stiffness=523 epsilon=0.0001
+    }
+    window-open {
+        duration-ms 150
+        curve "ease-out-expo"
+    }
+    window-close {
+        duration-ms 150
+        curve "ease-out-quad"
+    }
+    horizontal-view-movement {
+        spring damping-ratio=0.85 stiffness=423 epsilon=0.0001
+    }
+    window-movement {
+        spring damping-ratio=0.75 stiffness=323 epsilon=0.0001
+    }
+    window-resize {
+        spring damping-ratio=0.85 stiffness=423 epsilon=0.0001
+    }
+    config-notification-open-close {
+        spring damping-ratio=0.65 stiffness=923 epsilon=0.001
+    }
+    screenshot-ui-open {
+        duration-ms 200
+        curve "ease-out-quad"
+    }
+    overview-open-close {
+        spring damping-ratio=0.85 stiffness=800 epsilon=0.0001
+    }
+    slowdown 2.0
+}
+// === WINDOW RULES ===
+window-rule {
+    geometry-corner-radius 6
+    clip-to-geometry true
+    tiled-state true
+    draw-border-with-background false
+}
+//fastfetch rule
+window-rule {
+    match app-id="fastfetch"
+    open-floating true
+    default-column-width {
+        proportion 0.5
+    }
+    default-window-height {
+        proportion 0.6
+    }
+}
+//fsearch rule
+window-rule {
+    match app-id="io.github.cboxdoerfer.FSearch"
+    open-floating true
+    default-column-width {
+        proportion 0.5
+    }
+    default-window-height {
+        proportion 0.6
+    }
+}
+// blur windows
+window-rule {
+    match app-id="org.pwmt.zathura"
+    background-effect {
+        blur false
+    }
+ // geometry-corner-radius 10
+}
+window-rule {
+    // custom foot terminal open as a quicknote
+    // Mod+N see the noctalia/binds.kdl
+    match app-id="^quicknote$"
+    open-floating false
+    // default-floating-position x=0 y=0 relative-to="right"
+    default-column-width {
+        proportion 0.3
+    }
+ // default-window-height { proportion 0.8; }
+}
+window-rule {
+    match app-id="^org\\.gnome\\."
+    draw-border-with-background false
+    geometry-corner-radius 4
+    clip-to-geometry true
+}
+window-rule {
+    match app-id="^gnome-control-center$"
+    match app-id="^pavucontrol$"
+    match app-id="^nm-connection-editor$"
+    default-column-width {
+        proportion 0.5
+    }
+    open-floating false
+}
+window-rule {
+    match app-id="^btop$"
+    match app-id="^zellij$"
+    open-maximized-to-edges true
+}
+window-rule {
+    match app-id="^org\\.gnome\\.Nautilus$"
+    match app-id="^yazi %u$"
+}
+window-rule {
+    match app-id="Calculator$"
+    match app-id="Decibels$"
+    match app-id="^galculator$"
+    match app-id="^blueman-manager$"
+    // match app-id=r#"^org\.gnome\.Nautilus$"#
+    match app-id="org\\.gnome\\.NautilusPreviewer$"
+    match app-id="^xdg-desktop-portal$"
+    open-floating true
+}
+window-rule {
+    match app-id="^kew$"
+    default-column-width {
+        proportion 0.3
+    }
+    // default-window-height { proportion 0.5; }
+    open-floating false
+ // default-floating-position x=10 y=10 relative-to="top-left"
+}
+window-rule {
+    match app-id="^superfile$"
+    open-floating false
+    open-maximized-to-edges true
+}
+window-rule {
+    match is-active=false
+    opacity 1.0
+}
+// keep this rule down
+window-rule {
+    match title="^Open File$"
+    match title="^Save As"
+    match title="^File Upload"
+    match title="^About Zen Browser$"
+    default-column-width {
+        proportion 0.4
+    }
+    default-window-height {
+        proportion 0.4
+    }
+    open-floating true
+}
+debug {
+    honor-xdg-activation-with-invalid-serial
+}
+// === RECENT WINDOWS ===
+recent-windows {
+    binds {
+        Alt+Tab {
+            next-window scope="output"
+        }
+        Alt+Shift+Tab {
+            previous-window scope="output"
+        }
+        // grave is backtick
+        Alt+grave {
+            next-window filter="app-id"
+        }
+        Alt+Shift+grave {
+            previous-window filter="app-id"
+        }
+    }
+    highlight {
+        corner-radius 4
+    }
+}
+// === INCLUDE KEYBINDINGS AND SETTINGS ===
+include "~/.local/share/dotfiles/niri/niri_waybar/colors.kdl"
+include "~/.local/share/dotfiles/niri/niri_waybar/keybindings.kdl"

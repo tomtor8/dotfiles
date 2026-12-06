@@ -1,0 +1,47 @@
+layout {
+    background-color "transparent"
+
+    focus-ring {
+        on
+        width 2
+        active-color "#636a72"
+        inactive-color "#121317" // the same as background
+        urgent-color "#f07178"
+
+    }
+
+    border {
+        on
+        width 1
+        active-color   "#636a72"
+        inactive-color "#636a72"
+        urgent-color   "#f07178"
+    }
+
+    shadow {
+        on
+        softness 30
+        spread 12
+        offset x=0 y=8
+        draw-behind-window true
+        color "#000000C0"
+        inactive-color "#000000C0"
+    }
+
+    tab-indicator {
+        active-color   "#ff8f40"
+        inactive-color "#b3b1ad"
+        urgent-color   "#f38ba8"
+    }
+
+    insert-hint {
+        color "#e6b45080"
+    }
+}
+
+recent-windows {
+    highlight {
+        active-color   "#e6b450"
+        urgent-color   "#f38ba8"
+    }
+}

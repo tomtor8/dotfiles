@@ -1,0 +1,53 @@
+{:translate-shell "0.9.0"
+
+ :sgr-original ["light yellow" "bold"]
+ :sgr-original-phonetics ["yellow"]
+ :sgr-translation ["light cyan" "bold"]
+ :sgr-translation-phonetics ["cyan"]
+ :sgr-brief-translation ["light cyan" "bold"]
+ :sgr-brief-translation-phonetics ["cyan"]
+
+ :sgr-original-dictionary-detailed-word-class "magenta"
+ :sgr-original-dictionary-detailed-explanation ["white"]
+ :sgr-original-dictionary-detailed-example ["light green" "bold"]
+ :sgr-original-dictionary-detailed-synonyms "yellow"
+ :sgr-original-dictionary-detailed-synonyms-item ["yellow" "bold"]
+ :sgr-original-dictionary-synonyms "yellow"
+ :sgr-original-dictionary-synonyms-word-class "magenta"
+ :sgr-original-dictionary-synonyms-synonyms "yellow"
+ :sgr-original-dictionary-synonyms-synonyms-item ["light cyan" "bold"]
+ :sgr-original-dictionary-examples "yellow"
+ :sgr-original-dictionary-examples-example ["light green" "bold"]
+ :sgr-original-dictionary-examples-original ["light red" "bold"]
+ :sgr-original-dictionary-see-also "magenta"
+ :sgr-original-dictionary-see-also-phrases "magenta"
+ :sgr-original-dictionary-see-also-phrases-item ["magenta" "bold" "underline"]
+
+ :sgr-dictionary-word-class "magenta"
+ :sgr-dictionary-word ["light cyan" "bold"]
+ :sgr-dictionary-explanation "white"
+ :sgr-dictionary-explanation-item ["white" "bold"]
+
+ :sgr-alternatives-original ["light yellow" "bold"]
+ :sgr-alternatives-translations "white"
+ :sgr-alternatives-translations-item ["light cyan" "bold"]
+
+ :sgr-prompt-message "light yellow"
+ :sgr-prompt-message-original ["light yellow" "bold"]
+ :sgr-languages "yellow"
+ :sgr-languages-sl ["light yellow" "bold"]
+ :sgr-languages-tl ["light cyan" "bold"]
+ :fmt-languages "[ %s → %t ]"
+
+ :chr-source-seperator "═"
+ :sgr-source-seperator "yellow"
+ :chr-target-seperator "─"
+ :sgr-target-seperator "yellow"
+
+ :fmt-welcome-message "Translate Shell"
+ :sgr-welcome-message ["light yellow" "bold"]
+ :fmt-welcome-submessage "(:q to quit)"
+ :sgr-welcome-submessage "yellow"
+ :fmt-prompt "%s> "
+ :sgr-prompt ["light yellow" "bold"]
+}

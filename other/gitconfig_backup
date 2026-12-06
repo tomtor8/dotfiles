@@ -1,0 +1,15 @@
+[user]
+	name = Tomas Torday
+	email = tomas.torday@gmail.com.
+[init]
+	defaultBranch = main
+[core]
+	editor = nvim
+[color]
+	ui = auto
+[alias]
+	co = checkout
+	s = status
+	cm = commit -m
+	last = log -1 HEAD
+	lg = log --graph --pretty=format:'%C(yellow)%h%Creset -%C(red)%d%Creset %s %C(bold green)(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative

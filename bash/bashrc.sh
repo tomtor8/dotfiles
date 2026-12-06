@@ -2,7 +2,7 @@
 
 # command cp guards against the alias cp set down below
 run-hyprland() {
-    local src="$HOME/Code/dotfiles/noctalia/noctalia-for-hyprland.toml"
+    local src="$HOME/.local/share/dotfiles/noctalia/noctalia-for-hyprland.toml"
     local dst="$HOME/.config/noctalia/config.toml"
 
     diff -Z -B "$src" "$dst" >/dev/null
@@ -23,7 +23,7 @@ run-hyprland() {
 }
 
 run-umbriel() {
-    local src="$HOME/Code/dotfiles/noctalia/noctalia-for-umbriel.toml"
+    local src="$HOME/.local/share/dotfiles/noctalia/noctalia-for-umbriel.toml"
     local dst="$HOME/.config/noctalia/config.toml"
 
     diff -Z -B "$src" "$dst" >/dev/null
@@ -64,8 +64,6 @@ alias llm="eza -lhm --group-directories-first --icons -s=modified -r"
 alias lls="eza -lhm --group-directories-first --icons -s=size -r"
 alias cp="cp -i"
 
-alias dotfiles-down='rclone sync pcloud:backup_linux/dotfiles ~/Code/dotfiles -v -i'
-alias dotfiles-up='rclone sync ~/Code/dotfiles pcloud:backup_linux/dotfiles -v -i'
 alias templates-down='rclone sync pcloud:backup_linux/templates ~/Templates -v -i'
 alias templates-up='rclone sync ~/Templates pcloud:backup_linux/templates -v -i'
 

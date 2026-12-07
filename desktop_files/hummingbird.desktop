@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Hummingbird
+Comment=Music player
+Exec=sh -c '~/Code/appimages/hummingbird-x86_64.AppImage'
+Icon=/usr/share/icons/Papirus-Dark/64x64/apps/netease-cloud-music-gtk.svg
+Terminal=false'
+Categories=AudioVideo;Audio;Player;

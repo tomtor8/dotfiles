@@ -1,8 +1,5 @@
 [include]
 files = [
-  "/usr/share/umbriel/effects/animation/reveal/effect.toml",
-  "/usr/share/umbriel/effects/animation/squash/effect.toml",
-  "/usr/share/umbriel/effects/animation/workspace_wipe/effect.toml",
   "~/.local/share/dotfiles/umbriel/keybinds.toml",
   "~/.local/share/dotfiles/umbriel/colors-hp16arch.toml",
   "~/.local/share/dotfiles/umbriel/rules-hp16arch.toml",
@@ -37,7 +34,7 @@ blur = true
 
 [general]
 autostart = ["noctalia"]
-show_cheatsheet = true
+show_cheatsheet = false
 
 [layout]
 mode = "dwindle" # "scrolling", "dwindle", "master", "stacking"

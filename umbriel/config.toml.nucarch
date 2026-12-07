@@ -92,7 +92,7 @@ numlock_toggle = true
 theme = "Bibata-Modern-Ice"
 size = 28
 hide_when_typing = true
-hide_timeout_ms = 2000
+hide_timeout_ms = 5000
 
 [input.drag_edge_scroll]
 enabled = true

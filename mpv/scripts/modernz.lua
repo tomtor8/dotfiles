@@ -27,24 +27,24 @@ local user_opts = {
     font = "mpv-osd-symbols", -- font for the OSC (default: mpv-osd-symbols or the one set in mpv.conf)
 
     idlescreen = true, -- show mpv logo when idle
-    window_top_bar = "auto", -- show OSC window top bar: "auto", "yes", or "no" (borderless/fullscreen)
+    window_top_bar = "no", -- show OSC window top bar: "auto", "yes", or "no" (borderless/fullscreen)
     showwindowed = true, -- show OSC when windowed
     showfullscreen = true, -- show OSC when fullscreen
     showonselect = false, -- show OSC when a select menu is open
-    showonpause = true, -- show OSC when paused
+    showonpause = false, -- show OSC when paused
     keeponpause = "no", -- keep OSC visible while paused: "no", "bottombar", "both"
     greenandgrumpy = false, -- disable Santa hat in December
 
     -- OSC behaviour and scaling
-    hidetimeout = 1500, -- time (in ms) before OSC hides if no mouse movement
+    hidetimeout = 5000, -- time (in ms) before OSC hides if no mouse movement
     keep_with_cursor = true, -- keep OSC visible while cursor hovers over bottom or top bar
     fadeduration = 200, -- fade-out duration (in ms), set to 0 for no fade
     fadein = true, -- whether to enable fade-in effect
     minmousemove = 0, -- minimum mouse movement (in pixels) required to show OSC
     deadzonesize = 0.75, -- size of the deadzone (0.0 = whole screen, 1.0 = no deadzone)
-    deadzone_hide = "instant", -- hide behavior when cursor enters deadzone or leaves window: "instant" or "timeout"
-    osc_on_seek = true, -- show OSC when seeking
-    osc_on_start = "both", -- show OSC on start of every file ("no", "bottom", "top", "both")
+    deadzone_hide = "timeout", -- hide behavior when cursor enters deadzone or leaves window: "instant" or "timeout"
+    osc_on_seek = false, -- show OSC when seeking
+    osc_on_start = "no", -- show OSC on start of every file ("no", "bottom", "top", "both")
     mouse_seek_pause = true, -- pause video while seeking with mouse move (on button hold)
     force_seek_tooltip = false, -- force show seekbar tooltip on mouse drag, even if not hovering seekbar
 
@@ -53,10 +53,10 @@ local user_opts = {
     scalefullscreen = 1.0, -- osc scale factor when fullscreen
 
     -- Elements display
-    show_title = true, -- show title in the OSC
+    show_title = false, -- show title in the OSC
     title = "${media-title}", -- title: "${media-title}" or "${filename}"
-    title_font_size = 24, -- title font size
-    truncate_title = false, -- truncate title with ellipsis if it overflows
+    title_font_size = 20, -- title font size
+    truncate_title = true, -- truncate title with ellipsis if it overflows
     chapter_title_font_size = 16, -- chapter title font size
 
     cache_info = false, -- show cached time information
@@ -78,17 +78,17 @@ local user_opts = {
 
     -- Title bar settings
     show_window_title = false, -- show window title in borderless/fullscreen mode
-    window_title_font_size = 26, -- window title font size
-    window_controls = true, -- show window controls (close, minimize, maximize) in borderless/fullscreen
+    window_title_font_size = 20, -- window title font size
+    window_controls = false, -- show window controls (close, minimize, maximize) in borderless/fullscreen
     windowcontrols_independent = true, -- show window controls (top bar) and bottom bar independently on hover
 
     -- Subtitle and OSD display settings
-    sub_margins = true, -- raise subtitles above the OSC when shown
+    sub_margins = false, -- raise subtitles above the OSC when shown
     osd_margins = false, -- adjust OSD to not overlap with OSC
     dynamic_margins = true, -- update margins dynamically with OSC visibility
 
     -- Buttons display and functionality
-    subtitles_button = true, -- show the subtitles menu button
+    subtitles_button = false, -- show the subtitles menu button
     audio_tracks_button = true, -- show the audio tracks menu button
     jump_buttons = true, -- show the jump backward and forward buttons
     jump_amount = 10, -- change the jump amount in seconds
@@ -103,16 +103,16 @@ local user_opts = {
     volume_control_type = "linear", -- volume scale type: "linear" or "logarithmic"
     volumebar_unmute_on_click = false, -- unmute audio when adjusting volume slider with left click
     playlist_button = true, -- show playlist button
-    hide_empty_playlist_button = false, -- hide playlist button when no playlist exists
+    hide_empty_playlist_button = true, -- hide playlist button when no playlist exists
     gray_empty_playlist_button = false, -- gray out the playlist button when no playlist exists
 
     fullscreen_button = true, -- show fullscreen toggle button
-    info_button = true, -- show info button
-    ontop_button = true, -- show window on top button
+    info_button = false, -- show info button
+    ontop_button = false, -- show window on top button
     ontop_in_topbar = false, -- move ontop button to top bar when ontop is active
     screenshot_button = true, -- show screenshot button
 
-    download_button = true, -- show download button on web videos (requires yt-dlp and ffmpeg)
+    download_button = false, -- show download button on web videos (requires yt-dlp and ffmpeg)
     download_path = "~~desktop/mpv", -- default download directory for videos (https://mpv.io/manual/master/#paths)
 
     loop_button = true, -- show file loop button
@@ -130,32 +130,32 @@ local user_opts = {
     zoom_out_min = -1, -- minimum zoom out value
 
     -- Colors and style
-    osc_color = "#000000", -- accent color of the OSC and title bar
-    window_title_color = "#FFFFFF", -- color of the title in borderless/fullscreen mode
-    window_controls_color = "#FFFFFF", -- color of the window controls (close, minimize, maximize) in borderless/fullscreen mode
+    osc_color = "#121317", -- accent color of the OSC and title bar
+    window_title_color = "#E3E2E7", -- color of the title in borderless/fullscreen mode
+    window_controls_color = "#E3E2E7", -- color of the window controls (close, minimize, maximize) in borderless/fullscreen mode
     windowcontrols_close_hover = "#F45C5B", -- color of close window control on hover
     windowcontrols_max_hover = "#F8BC3A", -- color of maximize window controls on hover
     windowcontrols_min_hover = "#43CB44", -- color of minimize window controls on hover
-    title_color = "#FFFFFF", -- color of the title
-    cache_info_color = "#FFFFFF", -- color of the cache information
+    title_color = "#E3E2E7", -- color of the title
+    cache_info_color = "#E3E2E7", -- color of the cache information
     seekbar_cache_color = "#B1B1B1", -- color of the cache ranges on the seekbar
-    seekbarfg_color = "#FF8232", -- color of the seekbar progress
+    seekbarfg_color = "#C4C6D0", -- color of the seekbar progress
     seekbarbg_color = "#999999", -- color of the remaining seekbar
-    seek_handle_color = "#C96508", -- color of the seekbar handle
-    seek_handle_border_color = "#FF8232", -- inner border color drawn inside the seekbar handle (set to "disable" to disable)
+    seek_handle_color = "#1E1F23", -- color of the seekbar handle
+    seek_handle_border_color = "#C4C6D0", -- inner border color drawn inside the seekbar handle (set to "disable" to disable)
     volumebar_match_seek_color = false, -- match volume bar color with seekbar color (ignores side_buttons_color)
-    time_color = "#FFFFFF", -- color of the timestamps (below seekbar)
-    chapter_title_color = "#FFFFFF", -- color of the chapter title
-    side_buttons_color = "#FFFFFF", -- color of the side buttons (audio, subtitles, playlist, etc.)
-    middle_buttons_color = "#FFFFFF", -- color of the middle buttons (skip, jump, chapter, etc.)
-    playpause_color = "#FFFFFF", -- color of the play/pause button
+    time_color = "#E3E2E7", -- color of the timestamps (below seekbar)
+    chapter_title_color = "#E3E2E7", -- color of the chapter title
+    side_buttons_color = "#E3E2E7", -- color of the side buttons (audio, subtitles, playlist, etc.)
+    middle_buttons_color = "#E3E2E7", -- color of the middle buttons (skip, jump, chapter, etc.)
+    playpause_color = "#E3E2E7", -- color of the play/pause button
     held_element_color = "#999999", -- color of the element when held down (pressed)
-    hover_effect_color = "#FF8232", -- color of a hovered button when hover_effect includes "color"
+    hover_effect_color = "#C4C6D0", -- color of a hovered button when hover_effect includes "color"
     thumbnail_box_color = "#111111", -- color of the background for thumbnail box
     thumbnail_box_outline = "#404040", -- color of the border outline for thumbnail box
-    nibble_color = "#FF8232", -- color of chapter nibbles on the seekbar
-    nibble_current_color = "#FFFFFF", -- color of the current chapter nibble on the seekbar
-    ab_loop_color = "#2596be", -- color of the A/B loop range on the seekbar
+    nibble_color = "#C4C6D0", -- color of chapter nibbles on the seekbar
+    nibble_current_color = "#E3E2E7", -- color of the current chapter nibble on the seekbar
+    ab_loop_color = "#1E1F23", -- color of the A/B loop range on the seekbar
 
     osc_fade_strength = 100, -- strength of the OSC background fade (0 to disable)
     fade_blur_strength = 100, -- blur strength for the OSC alpha fade. caution: high values can take a lot of CPU time to render
@@ -164,7 +164,7 @@ local user_opts = {
     window_fade_blur_strength = 100, -- blur strength for the window title bar. caution: high values can take a lot of CPU time to render
     window_fade_transparency_strength = 0, -- use with "window_fade_blur_strength=0" to create a transparency box
     thumbnail_box_padding = 4.5, -- thumbnail box padding around the image
-    thumbnail_box_radius = 4, -- round corner radius for thumbnail box border (0 to disable)
+    thumbnail_box_radius = 0, -- round corner radius for thumbnail box border (0 to disable)
     thumbnail_box_outline_size = 1, -- thumbnail box border outline size (thickness)
 
     -- Button interaction settings

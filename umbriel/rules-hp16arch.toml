@@ -1,4 +1,18 @@
-# Rules
+# Scratchpad Rules
+[[window_rule]]
+match.is_alone = true
+border_width = 0
+
+# A wider Zen while it is alone
+[[window_rule]]
+match.is_alone = true
+match.app_id = "^zen$"
+default_scrolling_extent = 0.8
+
+[[window_rule]]
+match.app_id = "^losslesscut$"
+default_maximize = true
+
 [[window_rule]]
 match.app_id = "^kew$"
 default_scratchpad = "music"
@@ -31,7 +45,18 @@ title_bar = "off"
 match.is_scratchpad = true
 title_bar = "off"
 
+[[window_rule]]
+match.app_id = "^zen$"
+match.title = "^About Zen Browser$"
+default_floating = true
+default_floating_size = { width  = 0.3, height = 0.3 }
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.luciole-chooser$"
+default_floating = true
+
 # Darken everything behind the launcher
 [[layer_rule]]
 match.namespace = "^launcher$"
 dim_behind = 0.6
+

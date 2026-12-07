@@ -54,6 +54,8 @@
 "Mod+Alt+5" = { action = "window-set-region top", repeat = false }
 "Mod+Alt+6" = { action = "window-set-region bottom", repeat = false }
 
+"Mod+Alt+0" = { action = "window-center", repeat = false }
+
 # Resizing
 "Mod+Minus" = "window-modify-primary-extent -0.1"
 "Mod+Equal" = "window-modify-primary-extent +0.1"

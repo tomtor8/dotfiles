@@ -30,3 +30,14 @@ include=/usr/share/foot/onedark
 - the included script creates links to `gtk.css` and `settings.ini` files in both directories
 
 - don't forget to install `adw-gtk-theme` - read the instructions in your notes repository in the `gtk-theming.md`
+
+## MPV
+
+Custom lua script, see the GitHub page:
+
+[ModernZ](https://github.com/Samillion/ModernZ)
+
+Thumbnails created by:
+
+[ThumbFast](https://github.com/po5/thumbfast)
+

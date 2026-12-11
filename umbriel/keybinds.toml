@@ -1,3 +1,29 @@
+# Scratchpads
+
+[[scratchpad]]
+name = "music"
+spawn_when_empty = "foot --app-id kew -e kew"
+hide_when_empty = true
+
+[[scratchpad]]
+name = "notes"
+spawn_when_empty = "foot --app-id scratch-notes -e nvim ~/Documents/scratch/scratchpad.md"
+hide_when_empty = true
+
+[[scratchpad]]
+name = "monitor"
+spawn_when_empty = "foot --app-id scratch-monitor -e btop"
+hide_when_empty = true
+
+[[scratchpad]]
+name = "terminal"
+spawn_when_empty = "foot --app-id scratch-terminal"
+hide_when_empty = true
+
+[[scratchpad]]
+name = "myscratch"
+hide_when_empty = true
+
 [keybinds]
 "Mod" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false }
 "Mod+N" = { action = "spawn noctalia msg panel-toggle noctalia/notes:panel", repeat = false }
@@ -165,4 +191,3 @@
 "submap[panels],B" = { action = "spawn noctalia msg panel-toggle control-center bluetooth", repeat = false, submap = "reset" }
 "submap[panels],W" = { action = "spawn noctalia msg panel-toggle control-center weather", repeat = false, submap = "reset" }
 "submap[panels],Escape" = "submap reset"
-

@@ -3,41 +3,18 @@ files = [
   "~/.local/share/dotfiles/umbriel/keybinds.toml",
   "~/.local/share/dotfiles/umbriel/colors-hp16arch.toml",
   "~/.local/share/dotfiles/umbriel/rules-hp16arch.toml",
+  "~/.local/share/dotfiles/umbriel/animations.toml",
+  "~/.local/share/dotfiles/umbriel/input.toml",
 ]
-
-[animation.windows_in]
-curve = "spring:1,900"
-style = "popin"
-scale = 0.5
-
-[animation.windows_out]
-curve = "spring:1,1400"
-style = "popin"
-scale = 0.8
-
-[animation.windows_move]
-enabled = true
-curve = "spring:1,800"
-
-[animation.windows_resize]
-enabled = true
-curve = "spring:1,900"
-
-[animation.workspaces]
-style = "slide"
-enabled = true
-curve = "spring:0.9,400"
-
-[animation.scratchpad]
-dim = 0.6
-blur = true
 
 [general]
 autostart = ["noctalia"]
 show_cheatsheet = false
 
+# LAYOUT & APPEARANCE
+
 [layout]
-mode = "dwindle" # "scrolling", "dwindle", "master", "stacking"
+mode = "dwindle"  # "scrolling", "dwindle", "master", "stacking"
 gap = 6
 
 [layout.scrolling]
@@ -62,62 +39,17 @@ saturation = 1.1
 style = "titles"
 font = "Lexend Bold 10"
 
+# For stacking layout keep mode on
 [appearance.title_bar]
-mode = "off" # for stacking layout keep on
+mode = "off"
 font = "Lexend 10"
 button_corner_radius = 2
 button_glyph = "never"
 
-# DP-1 is LG
+# MONITORS
+# DP-1 is LG, eDP-1 is hp16
+
 [output.eDP-1]
 scale = 1.5
 workspaces = "dynamic"
 workspace_axis = "vertical"
-
-[input]
-middle_click_paste = false
-
-[input.keyboard]
-layout = "us,sk,es"
-options = "grp:shifts_toggle,caps:escape"
-numlock_toggle = true
-
-[input.touchpad]
-tap = true
-natural_scroll = true
-
-[input.cursor]
-theme = "Bibata-Modern-Ice"
-size = 28
-hide_when_typing = true
-hide_timeout_ms = 5000
-
-[input.drag_edge_scroll]
-enabled = true
-trigger_zone = 30
-
-# Scratchpads
-
-[[scratchpad]]
-name = "music"
-spawn_when_empty = "foot --app-id kew -e kew"
-hide_when_empty = true
-
-[[scratchpad]]
-name = "notes"
-spawn_when_empty = "foot --app-id scratch-notes -e nvim ~/Documents/scratch/scratchpad.md"
-hide_when_empty = true
-
-[[scratchpad]]
-name = "monitor"
-spawn_when_empty = "foot --app-id scratch-monitor -e btop"
-hide_when_empty = true
-
-[[scratchpad]]
-name = "terminal"
-spawn_when_empty = "foot --app-id scratch-terminal"
-hide_when_empty = true
-
-[[scratchpad]]
-name = "myscratch"
-hide_when_empty = true

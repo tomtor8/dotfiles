@@ -1,0 +1,22 @@
+[input]
+middle_click_paste = false
+
+[input.keyboard]
+layout = "us,sk,es"
+options = "grp:shifts_toggle,caps:escape"
+numlock_toggle = true
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+tap_and_drag = true
+
+[input.cursor]
+theme = "Bibata-Modern-Ice"
+size = 28
+hide_when_typing = true
+hide_timeout_ms = 5000
+
+[input.drag_edge_scroll]
+enabled = true
+trigger_zone = 30

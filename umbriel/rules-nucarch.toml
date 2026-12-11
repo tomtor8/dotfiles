@@ -49,7 +49,7 @@ title_bar = "off"
 match.app_id = "^zen$"
 match.title = "^About Zen Browser$"
 default_floating = true
-default_floating_size = { width  = 0.3, height = 0.3 }
+default_floating_size = { width = 0.3, height = 0.3 }
 
 [[window_rule]]
 match.app_id = "^dev.noctalia.luciole-chooser$"
@@ -59,4 +59,3 @@ default_floating = true
 [[layer_rule]]
 match.namespace = "^launcher$"
 dim_behind = 0.6
-

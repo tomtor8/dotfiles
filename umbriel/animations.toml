@@ -1,0 +1,32 @@
+[animation.windows_in]
+curve = "spring:1,400"
+style = "popin"
+scale = 0.5
+
+[animation.windows_out]
+curve = "spring:1,600"
+style = "popin"
+scale = 0.8
+
+[animation.windows_move]
+enabled = true
+curve = "spring:1,500"
+
+[animation.windows_resize]
+enabled = true
+curve = "spring:1,200"
+
+[animation.dialogs]
+dim = 0.6
+
+[animation.dim_unfocused]
+dim = 0.0
+
+[animation.workspaces]
+style = "slide"
+enabled = true
+curve = "spring:0.8,200"
+
+[animation.scratchpad]
+dim = 0.6
+blur = true

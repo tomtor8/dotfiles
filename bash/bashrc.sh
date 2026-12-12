@@ -47,6 +47,10 @@ run-umbriel() {
 [[ $- != *i* ]] && return
 
 alias ls='ls --color=auto'
+alias lt='eza --tree --level=2 --long --icons --git'
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ....='cd ../../..'
 alias grep='grep --color=auto'
 alias nv='nvim'
 

@@ -111,25 +111,25 @@ if status is-interactive
     alias luacheck="lua-language-server --check"
     # check python files: pycheck filename
     alias pycheck="basedpyright"
-    alias ls="eza --group-directories-first --icons"
-    alias la="eza -a --group-directories-first --icons"
-    alias ll="eza -lhmH --group-directories-first --icons"
-    alias llt="eza -lhmH --tree --level=2 --group-directories-first --icons"
-    alias lla="eza -alhmH --group-directories-first --icons"
+    alias ls="eza --group-directories-first --icons --git"
+    alias lt="eza --tree --level=2 --group-directories-first --icons --git"
+    alias la="eza -a --group-directories-first --icons --git"
+    alias ll="eza -lhmH --group-directories-first --icons --git"
+    alias llt="eza -lhmH --tree --level=2 --group-directories-first --icons --git"
+    alias lla="eza -alhmH --group-directories-first --icons --git"
     # sort by time modified fromt the newest
-    alias llm="eza -lhm --group-directories-first --icons -s=modified -r"
+    alias llm="eza -lhm --group-directories-first --icons --git -s=modified -r"
     # sort by size from the biggest
-    alias lls="eza -lhm --group-directories-first --icons -s=size -r"
+    alias lls="eza -lhm --group-directories-first --icons --git -s=size -r"
     alias cp="cp -i"
     alias mplay="mpv --no-video --term-osd-bar=yes --term-osd-bar-chars='|--|' --msg-level=all=status,ao=no,ffmpeg=no,cplayer=warn"
     alias mplays="mpv --no-video --term-osd-bar=yes --term-osd-bar-chars='|--|' --msg-level=all=status,ao=no,ffmpeg=no,cplayer=warn --shuffle"
     # alias ncdu="ncdu --color dark"
-    alias ocr-ru="sed -i 's/-l [a-z]\{3\} /-l rus /g' /home/tom/Code/shell/ocr_screenshot_in_clipboard/ocr-screenshot-in-clipboard.sh"
-    alias ocr-es="sed -i 's/-l [a-z]\{3\} /-l spa /g' /home/tom/Code/shell/ocr_screenshot_in_clipboard/ocr-screenshot-in-clipboard.sh"
-    alias ocr-sk="sed -i 's/-l [a-z]\{3\} /-l slk /g' /home/tom/Code/shell/ocr_screenshot_in_clipboard/ocr-screenshot-in-clipboard.sh"
-    alias ocr-en="sed -i 's/-l [a-z]\{3\} /-l eng /g' /home/tom/Code/shell/ocr_screenshot_in_clipboard/ocr-screenshot-in-clipboard.sh"
-    alias ocr-hu="sed -i 's/-l [a-z]\{3\} /-l hun /g' /home/tom/Code/shell/ocr_screenshot_in_clipboard/ocr-screenshot-in-clipboard.sh"
-    alias ocr-lang="rg 'tesseract stdin stdout' /home/tom/Code/shell/ocr_screenshot_in_clipboard/ocr-screenshot-in-clipboard.sh | sed -E 's/.*-l ([a-z]{3}).*/\1/'"
+    # alias ocr-ru="sed -i 's/-l [a-z]\{3\} /-l rus /g' /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish"
+    # alias ocr-es="sed -i 's/-l [a-z]\{3\} /-l spa /g' /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish"
+    # alias ocr-sk="sed -i 's/-l [a-z]\{3\} /-l slk /g' /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish"
+    # alias ocr-en="sed -i 's/-l [a-z]\{3\} /-l eng /g' /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish"
+    # alias ocr-hu="sed -i 's/-l [a-z]\{3\} /-l hun /g' /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish"
 end
 
 # ZOXIDE AND STARFISH INTEGRATION {{{1

@@ -2,6 +2,7 @@ include=~/.local/share/dotfiles/fuzzel/themes/tropic-island-morning.ini
 font=Lexend Medium:size=16
 use-bold=yes
 icon-theme=Papirus-Dark
+icons-enabled=false
 terminal=foot -a '{cmd}' -T '{cmd}' {cmd}
 lines=10
 width=30
@@ -14,8 +15,8 @@ exit-on-keyboard-focus-loss=yes
 
 [border]
 width=3
-radius=12
-selection-radius=6
+radius=0
+selection-radius=0
 
 [dmenu]
 

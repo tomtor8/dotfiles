@@ -6,7 +6,7 @@ font=JetBrainsMono NF:size=14
 pad=2x2x2x2 center
 
 # import colors
-include=~/.local/share/dotfiles/foot/themes/ayu-dark.ini
+include=/usr/share/foot/themes/rose-pine
 
 [colors-dark]
 # enable blur and transparency

@@ -1,0 +1,61 @@
+[include]
+files = [
+  "~/.local/share/dotfiles/umbriel/keybinds.toml",
+  "~/.local/share/dotfiles/umbriel/colors-hp16arch.toml",
+  "~/.local/share/dotfiles/umbriel/rules-hp16arch.toml",
+  "~/.local/share/dotfiles/umbriel/animations.toml",
+  "~/.local/share/dotfiles/umbriel/input.toml",
+]
+
+[general]
+autostart = ["noctalia"]
+show_cheatsheet = false
+
+# LAYOUT & APPEARANCE
+
+[layout]
+mode = "scrolling"  # "scrolling", "dwindle", "master", "stacking"
+gap = 6
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+
+[appearance]
+prefer_no_csd = true
+border_width = 3
+corner_radius = 0
+
+[appearance.blur]
+enabled = false
+optimized = true
+passes = 2
+radius = 3
+noise = 0.02
+brightness = 0.9
+contrast = 0.9
+saturation = 1.1
+
+[appearance.tab_bar]
+style = "titles"
+font = "Lexend Bold 10"
+
+# For stacking layout keep mode on
+[appearance.title_bar]
+mode = "off"
+font = "Lexend 10"
+button_corner_radius = 2
+button_glyph = "never"
+
+# MONITORS
+# DP-1 is LG, eDP-1 is hp16
+
+[output.eDP-1]
+scale = 1.0
+workspaces = "dynamic"
+workspace_axis = "vertical"
+
+# LG Ultra, HDMI connection
+[output.DP-2]
+scale = 1.2
+workspaces = "dynamic"
+workspace_axis = "vertical"

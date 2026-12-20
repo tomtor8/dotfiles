@@ -46,5 +46,5 @@ shell_integration no-cursor
 
 # BEGIN_KITTY_THEME
 # Ayu
-include ~/.local/share/dotfiles/kitty/themes/ayu-dark.conf
+include ~/.local/share/dotfiles/kitty/themes/rose-pine.conf
 # END_KITTY_THEME

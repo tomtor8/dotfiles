@@ -1,4 +1,4 @@
-include=~/.local/share/dotfiles/fuzzel/themes/ayu-dark-hp16.ini
+include=~/.local/share/dotfiles/fuzzel/themes/rose-pine.ini
 font=Lexend Medium:size=16
 use-bold=yes
 icon-theme=Papirus-Dark
@@ -14,8 +14,8 @@ exit-on-keyboard-focus-loss=yes
 
 [border]
 width=3
-radius=12
-selection-radius=6
+radius=0
+selection-radius=0
 
 [dmenu]
 

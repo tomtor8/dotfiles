@@ -124,12 +124,6 @@ if status is-interactive
     alias cp="cp -i"
     alias mplay="mpv --no-video --term-osd-bar=yes --term-osd-bar-chars='|--|' --msg-level=all=status,ao=no,ffmpeg=no,cplayer=warn"
     alias mplays="mpv --no-video --term-osd-bar=yes --term-osd-bar-chars='|--|' --msg-level=all=status,ao=no,ffmpeg=no,cplayer=warn --shuffle"
-    # alias ncdu="ncdu --color dark"
-    # alias ocr-ru="sed -i 's/-l [a-z]\{3\} /-l rus /g' /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish"
-    # alias ocr-es="sed -i 's/-l [a-z]\{3\} /-l spa /g' /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish"
-    # alias ocr-sk="sed -i 's/-l [a-z]\{3\} /-l slk /g' /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish"
-    # alias ocr-en="sed -i 's/-l [a-z]\{3\} /-l eng /g' /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish"
-    # alias ocr-hu="sed -i 's/-l [a-z]\{3\} /-l hun /g' /home/tom/Projects/fish/ocr_scripts/ocr-screenshot-in-clipboard.fish"
 end
 
 # ZOXIDE AND STARFISH INTEGRATION {{{1

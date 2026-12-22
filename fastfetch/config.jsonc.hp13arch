@@ -6,7 +6,7 @@
   "logo": {
     "source": "~/.local/share/dotfiles/fastfetch/arch",
     "color": {
-      "1": "#36a3d9"
+      "1": "#9ccfd8"
     },
     "type": "file",
     "padding": {
@@ -18,9 +18,9 @@
   "display": {
     "separator": "    ",
     "color": {
-        "keys": "#5ccfe6",
+        "keys": "#ebbcba",
         "separator": "#3e4b59",
-        "output": "#b3b1ad"
+        "output": "#e0def4"
     }
   },
   "modules": [
@@ -28,7 +28,7 @@
     "break",
     {
       "type": "custom",
-      "format": "{#italic_yellow}  DATE & TIME INFO {#}"
+      "format": "{#bold_white}  DATE & TIME INFO {#}"
     },
     "break",
     {
@@ -50,7 +50,7 @@
     "break",
     {
       "type": "custom",
-      "format": "{#italic_yellow}  SOFTWARE {#}"
+      "format": "{#bold_white}  SOFTWARE {#}"
     },
     "break",
     {
@@ -86,7 +86,7 @@
     {
       "type": "custom",
       //"format": "  Hardware "
-      "format": "{#italic_yellow}  HARDWARE {#}"
+      "format": "{#bold_white}  HARDWARE {#}"
     },
     "break",
     {

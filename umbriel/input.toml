@@ -1,6 +1,9 @@
 [input]
 middle_click_paste = false
 
+[input.focus]
+follows_mouse = "sloppy"
+
 [input.keyboard]
 layout = "us,sk,es"
 options = "grp:shifts_toggle,caps:escape"

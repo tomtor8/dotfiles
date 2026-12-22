@@ -11,6 +11,16 @@ tap = true
 natural_scroll = true
 tap_and_drag = true
 
+[input.touchpad.gestures.three_finger]
+up = "none"
+down = "none"
+left = "none"
+right = "none"
+
+[input.touchpad.gestures.four_finger]
+up = "workspaces"
+down = "workspaces"
+
 [input.cursor]
 theme = "Bibata-Modern-Ice"
 size = 28

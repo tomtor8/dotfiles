@@ -1,12 +1,12 @@
 # Scratchpad Rules
 [[window_rule]]
-match.is_alone = true
+match.is_only_window = true
 border_width = 0
 
 # A wider Zen while it is alone
 [[window_rule]]
 match.is_alone = true
-match.app_id = "^zen$"
+match.app_id = ["^vivaldi$", "^zen$"]
 default_scrolling_extent = 0.8
 
 [[window_rule]]

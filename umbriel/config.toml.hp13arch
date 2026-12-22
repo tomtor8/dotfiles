@@ -1,7 +1,7 @@
 [include]
 files = [
   "~/.local/share/dotfiles/umbriel/keybinds.toml",
-  "~/.local/share/dotfiles/umbriel/colors-hp16arch.toml",
+  "~/.local/share/dotfiles/umbriel/colors-hp13arch.toml",
   "~/.local/share/dotfiles/umbriel/rules-hp16arch.toml",
   "~/.local/share/dotfiles/umbriel/animations.toml",
   "~/.local/share/dotfiles/umbriel/input.toml",
@@ -55,7 +55,7 @@ workspaces = "dynamic"
 workspace_axis = "vertical"
 
 # LG Ultra, HDMI connection
-[output.DP-2]
+[output.DP-1]
 scale = 1.2
 workspaces = "dynamic"
 workspace_axis = "vertical"

@@ -25,7 +25,7 @@ name = "myscratch"
 hide_when_empty = true
 
 [keybinds]
-"Mod" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false }
+"Ctrl+Space" = { action = "spawn noctalia msg panel-toggle noctalia/umbriel-companion:panel", repeat = false }
 "Mod+N" = { action = "spawn noctalia msg panel-toggle noctalia/notes:panel", repeat = false }
 "Mod+X" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Alt+Space" = "spawn noctalia msg panel-toggle launcher"
@@ -39,7 +39,6 @@ hide_when_empty = true
 "Mod+Space" = { action = "spawn ~/Projects/fish/other/win-manager-actions.fish", repeat = false }
 "Mod+E" = { action = "spawn luciole", repeat = false }
 "Mod+C" = { action = "spawn noctalia msg color-pick", repeat = false }
-"Ctrl+Space" = { action = "spawn noctalia msg panel-toggle nightwatch75/file-search:panel", repeat = false }
 
 # Scratchpad Keybinds
 

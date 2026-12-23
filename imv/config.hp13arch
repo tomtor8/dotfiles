@@ -6,16 +6,16 @@
 # Suppress built-in key bindings, and specify them explicitly in this
 # config file.
 # suppress_default_binds = true
-background = 0b0e14
+background = 191724
 # options are none: shows the image at its actual size
 # shrink: scales down the image, full: fits the image, crop: fills the window
 scaling_mode = full
 overlay = false
 loop_input = true
 # font type and size
-overlay_font = Adwaita\ Sans:16
-overlay_text_color = b3b1ad
-overlay_background_color = 0b0e14
+overlay_font = Lexend:14
+overlay_text_color = e0def4
+overlay_background_color = 191724
 overlay_position_bottom = true
 # duration defaults to 0, means no slideshow
 # in seconds

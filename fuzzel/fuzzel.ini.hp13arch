@@ -1,5 +1,5 @@
 include=~/.local/share/dotfiles/fuzzel/themes/rose-pine.ini
-font=Lexend Medium:size=16
+font=Lexend Medium:size=14
 use-bold=yes
 icon-theme=Papirus-Dark
 terminal=foot -a '{cmd}' -T '{cmd}' {cmd}

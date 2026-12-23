@@ -2,7 +2,7 @@
 files = [
   "~/.local/share/dotfiles/umbriel/keybinds.toml",
   "~/.local/share/dotfiles/umbriel/colors-hp13arch.toml",
-  "~/.local/share/dotfiles/umbriel/rules-hp16arch.toml",
+  "~/.local/share/dotfiles/umbriel/rules-hp13arch.toml",
   "~/.local/share/dotfiles/umbriel/animations.toml",
   "~/.local/share/dotfiles/umbriel/input.toml",
 ]

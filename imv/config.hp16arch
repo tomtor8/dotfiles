@@ -13,7 +13,7 @@ scaling_mode = full
 overlay = false
 loop_input = true
 # font type and size
-overlay_font = Adwaita\ Sans:16
+overlay_font = Lexend:14
 overlay_text_color = b3b1ad
 overlay_background_color = 0b0e14
 overlay_position_bottom = true

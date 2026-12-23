@@ -30,7 +30,7 @@ hide_when_empty = true
 "Mod+X" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Alt+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = { action = "window-close", repeat = false }
-"Mod+W" = "spawn ~/.local/bin/zen"
+"Mod+W" = "spawn /opt/vivaldi/vivaldi"
 "Mod+Return" = { action = "spawn kitty", repeat = false }
 "Mod+Escape" = "session-quit"
 "Mod+O" = { action = "overview-toggle", repeat = false }

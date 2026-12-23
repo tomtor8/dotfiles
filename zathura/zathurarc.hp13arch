@@ -10,4 +10,4 @@ map w adjust_window "width"
 map i recolor
 set adjust-open "width"
 
-include /home/tom/.local/share/dotfiles/zathura/themes/ayu-dark
+include /home/tom/.local/share/dotfiles/zathura/themes/rose-pine

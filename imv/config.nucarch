@@ -13,7 +13,7 @@ scaling_mode = full
 overlay = true
 loop_input = true
 # font type and size
-overlay_font = Lexend :12
+overlay_font = Lexend:12
 overlay_text = [${imv_current_index}/${imv_file_count}] $(basename "$imv_current_file")
 overlay_text_color = b3b1ad
 overlay_background_color = 0b0e14

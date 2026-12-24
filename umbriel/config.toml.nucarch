@@ -1,5 +1,6 @@
 [include]
 files = [
+  "~/.local/share/dotfiles/umbriel/layout.toml",
   "~/.local/share/dotfiles/umbriel/keybinds.toml",
   "~/.local/share/dotfiles/umbriel/colors-nucarch.toml",
   "~/.local/share/dotfiles/umbriel/rules-nucarch.toml",
@@ -13,9 +14,11 @@ show_cheatsheet = false
 
 # LAYOUT & APPEARANCE
 
-[layout]
-mode = "scrolling"  # "scrolling", "dwindle", "master", "stacking"
-gap = 6
+# The following three lines are ignored by git in layout.toml
+# used for machine specific settings and scripting
+# [layout]
+# mode = "scrolling"  # "scrolling", "dwindle", "master", "stacking"
+# gap = 6
 
 [layout.scrolling]
 default_extent_fraction = 0.5

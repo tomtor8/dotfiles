@@ -14,8 +14,7 @@ show_cheatsheet = false
 
 # LAYOUT & APPEARANCE
 
-# The following three lines are ignored by git in layout.toml
-# used for machine specific settings and scripting
+# git ignored local settings
 # [layout]
 # mode = "scrolling"  # "scrolling", "dwindle", "master", "stacking"
 # gap = 6
@@ -25,11 +24,13 @@ default_extent_fraction = 0.5
 
 [appearance]
 prefer_no_csd = true
-border_width = 3
-corner_radius = 0
+# git ignored local settings
+# border_width = 3
+# corner_radius = 0
 
 [appearance.blur]
-enabled = false
+# git ignored local settings
+# enabled = false
 optimized = true
 passes = 2
 radius = 3
@@ -50,15 +51,17 @@ button_corner_radius = 2
 button_glyph = "never"
 
 # MONITORS
-# DP-1 is LG, eDP-1 is hp16
 
-[output.eDP-1]
-scale = 1.0
+# HP13
+[output."AU Optronics 0x422D Unknown"]
+# git ignored local settings
+# scale = 1.0
 workspaces = "dynamic"
 workspace_axis = "vertical"
 
 # LG Ultra, HDMI connection
 [output."LG Electronics LG Ultra HD 0x0000864D"]
-scale = 1.5
+# git ignored local settings
+# scale = 1.5
 workspaces = "dynamic"
 workspace_axis = "vertical"

@@ -7,7 +7,14 @@
 
 ## btop
 
+- **don't link the config file itself**, just copy it to the btop config directory
 - default themes are located at `/usr/share/btop/themes/` directory
+- if you want to use custom themes, symlink the themes directory to `~/.config/btop/themes`
+- in the btop.conf set the color_theme like this:
+
+```conf
+color_theme = "rose-pine"
+```
 
 ## foot
 

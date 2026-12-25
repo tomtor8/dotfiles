@@ -1,6 +1,6 @@
 [storage]
-key_source = "file"
-key_file = "/home/tom/.config/noctalia/noctalia-storage-key"
+# key_source = "file"
+# key_file = "/home/tom/.config/noctalia/noctalia-storage-key"
 
 # Hyprland layout switcher widget
 [widget.toggle]

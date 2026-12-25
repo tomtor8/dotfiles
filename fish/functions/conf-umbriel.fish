@@ -1,30 +1,34 @@
 function conf-umbriel --argument-names action key value
+    set -f local_settings_file ~/.local/share/dotfiles/umbriel/layout.toml
+    test -e $local_settings_file
+    or begin
+        echo "Local umbriel settings file doesn't exist!"
+        return 1
+    end
     switch "$action $key"
         case "get layout"
-            # umbriel command to get layout
+            echo "Active global layout: $(umbriel config get layout.mode)"
+            echo "Focused workspace layout: $(umbriel workspaces --json | jq -r '.[] | select(.focused) | .layout')"
         case "get gap"
-            # umbriel command to get gap
+            echo "Current gap: $(umbriel config get layout.gap)"
         case "set layout"
             if not contains -- "$value" scrolling dwindle master stacking
                 echo "Layout must be one of: scrolling|dwindle|master|stacking" >&2
                 return 1
             end
-            # umbriel or shell command to set layout
+            echo "Setting layout: $value"
+            sed -i -E '/^\[layout\]/,/^\[/ s/^(\s*mode\s*=\s*)"[^"]*"/\1"'$value'"/' \
+                "$local_settings_file"
         case "set gap"
-            # check if integer
             if not string match -qr '^\d+$' -- "$value"
                 echo "Gap must be an integer!" >&2
                 return 1
             end
-            # umbriel or shell command to set gap
+            echo "Setting gap: $value"
+            sed -i -E '/^\[layout\]/,/^\[/ s/^(\s*gap\s*=\s*)[0-9]+/\1'$value'/' \
+                "$local_settings_file"
         case "*"
             echo "Usage: conf-umbriel get|set layout|gap [value]" >&2
             return
     end
-    if not contains -- "$mode" scrolling dwindle master stacking
-        echo "Usage: umbriel-layout scrolling|dwindle|master|stacking" >&2
-        return 1
-    end
-
-    sed -i -E '/^\[layout\]/,/^\[/ s/^([[:space:]]*mode[[:space:]]*=[[:space:]]*)"[^"]*"/\1"'$mode'"/' ~/.local/share/dotfiles/umbriel/layout.toml
 end

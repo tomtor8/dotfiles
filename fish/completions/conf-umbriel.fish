@@ -2,9 +2,10 @@
 # -d description
 # -a arguments (list of strings or a result of a command substitution)
 # __ hides the function name from completions
+# the functions is fired on pressing Tab
 function __conf_typed
     set -l words (commandline -pcx)
-    set -e words[1]
+    set -e words[1] # erase the first command ie conf-umbriel
     test "$words" = "$argv"
 end
 

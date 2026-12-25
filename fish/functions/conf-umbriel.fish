@@ -1,6 +1,6 @@
 function conf-umbriel --argument-names action key value
     set -f local_settings_file ~/.local/share/dotfiles/umbriel/local-settings.toml
-    set -f monitor (umbriel workspaces --json | jq -r '.[] | select(.focused) | .output')
+    set -f monitor (umbriel outputs --json | jq -r '.[] | select(.focused) | .config_name')
     if test -z "$monitor"
         echo "No focused monitor found" >&2
         return 1
@@ -17,7 +17,7 @@ function conf-umbriel --argument-names action key value
         case "get gap"
             echo "Current gap: $(umbriel config get layout.gap)"
         case "get scale"
-            echo "Focused monitor $monitor scale: $(umbriel config get output.$monitor.scale)"
+            echo "Focused monitor $monitor scale: $(umbriel config get output.\"$monitor\".scale)"
         case "get blur"
             echo "Blur status: $(umbriel config get appearance.blur.enabled)"
         case "get border_width"
@@ -54,7 +54,7 @@ function conf-umbriel --argument-names action key value
                 return 1
             end
 
-            set -l range "/^\[output\.$monitor\]/,/^\[/"
+            set -l range "/^\[output\.\"$monitor\"\]/,/^\[/"
             if not sed -n "$range p" "$local_settings_file" | grep -qE '^\s*scale\s*='
                 echo "No scale setting for $monitor in $local_settings_file" >&2
                 return 1

@@ -1,5 +1,6 @@
 [include]
 files = [
+  "~/.local/share/dotfiles/umbriel/local-settings.toml",
   "~/.local/share/dotfiles/umbriel/keybinds.toml",
   "~/.local/share/dotfiles/umbriel/colors-hp16arch.toml",
   "~/.local/share/dotfiles/umbriel/rules-hp16arch.toml",
@@ -13,20 +14,23 @@ show_cheatsheet = false
 
 # LAYOUT & APPEARANCE
 
-[layout]
-mode = "dwindle"  # "scrolling", "dwindle", "master", "stacking"
-gap = 6
+# git ignore in local settings
+# [layout]
+# mode = "dwindle"  # "scrolling", "dwindle", "master", "stacking"
+# gap = 6
 
 [layout.scrolling]
 default_extent_fraction = 0.5
 
 [appearance]
 prefer_no_csd = true
-border_width = 3
-corner_radius = 12
+# git ignore in local settings
+# border_width = 3
+# corner_radius = 12
 
 [appearance.blur]
-enabled = true
+# git ignore in local settings
+# enabled = true
 optimized = true
 passes = 2
 radius = 3
@@ -47,14 +51,18 @@ button_corner_radius = 2
 button_glyph = "never"
 
 # MONITORS
+# run `umbriel outputs`: find config name
 # DP-1 is LG, eDP-1 is hp16
 
-[output.eDP-1]
-scale = 1.5
+# HP16 display
+[output."AU Optronics 0xDD95 Unknown"]
+# git ignore in local settings
+# scale = 1.5
 workspaces = "dynamic"
 workspace_axis = "vertical"
 
-[output.DP-1]
-scale = 1.5
+[output."LG Electronics LG Ultra HD 0x0000864D"]
+# git ignore in local settings
+# scale = 1.5
 workspaces = "dynamic"
 workspace_axis = "vertical"

@@ -53,7 +53,7 @@ button_glyph = "never"
 # MONITORS
 # DP-1 is LG, eDP-1 is hp16
 
-[output.DP-1]
+[output."LG Electronics LG Ultra HD 0x0000864D"]
 # git ignored local-settings.toml
 # scale = 1.5
 workspaces = "dynamic"

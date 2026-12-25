@@ -8,9 +8,10 @@ function __conf_typed
     set -e words[1] # erase the first command ie conf-umbriel
     test "$words" = "$argv"
 end
-set -l monitor (umbriel workspaces --json | jq -r '.[] | select(.focused) | .output')
+set -l monitor (umbriel outputs --json | jq -r '.[] | select(.focused) | .config_name')
 or return 1
-set -l scale (umbriel config get output.$monitor.scale)
+set -l scale (umbriel config get "output.\"$monitor\".scale")
+# set -l scale (umbriel outputs --json | jq -r '.[] | select(.focused) | .scale')
 or set scale unknown
 
 set -l gap (umbriel config get layout.gap)
@@ -43,7 +44,7 @@ complete -c conf-umbriel -n '__conf_typed set' -a border_width -d "current: $bor
 complete -c conf-umbriel -n '__conf_typed get' -a corner_radius -d 'Show current corner radius'
 complete -c conf-umbriel -n '__conf_typed set' -a corner_radius -d "current: $corner_radius"
 complete -c conf-umbriel -n '__conf_typed get' -a scale -d 'Show current output scale'
-complete -c conf-umbriel -n '__conf_typed set' -a scale -d "$monitor: current $scale"
+complete -c conf-umbriel -n '__conf_typed set' -a scale -d "$(string shorten --max 15 $monitor): current $scale"
 complete -c conf-umbriel -n '__conf_typed get' -a blur -d 'Show blur status'
 complete -c conf-umbriel -n '__conf_typed set' -a blur -d "current: $blur"
 complete -c conf-umbriel -n "__conf_typed set layout" -a "dwindle master scrolling stacking"

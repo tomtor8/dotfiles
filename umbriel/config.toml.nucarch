@@ -1,6 +1,6 @@
 [include]
 files = [
-  "~/.local/share/dotfiles/umbriel/layout.toml",
+  "~/.local/share/dotfiles/umbriel/local-settings.toml",
   "~/.local/share/dotfiles/umbriel/keybinds.toml",
   "~/.local/share/dotfiles/umbriel/colors-nucarch.toml",
   "~/.local/share/dotfiles/umbriel/rules-nucarch.toml",
@@ -14,22 +14,23 @@ show_cheatsheet = false
 
 # LAYOUT & APPEARANCE
 
-# The following three lines are ignored by git in layout.toml
-# used for machine specific settings and scripting
+# git ignored local-settings.toml
 # [layout]
-# mode = "scrolling"  # "scrolling", "dwindle", "master", "stacking"
-# gap = 6
+# mode = "master"  # "scrolling", "dwindle", "master", "stacking"
+# gap = 0
 
 [layout.scrolling]
 default_extent_fraction = 0.5
 
 [appearance]
 prefer_no_csd = true
-border_width = 3
-corner_radius = 0
+# git ignored local-settings.toml
+# border_width = 3
+# corner_radius = 0
 
 [appearance.blur]
-enabled = true
+# git ignored local-settings.toml
+# enabled = true
 optimized = true
 passes = 2
 radius = 3
@@ -53,6 +54,7 @@ button_glyph = "never"
 # DP-1 is LG, eDP-1 is hp16
 
 [output.DP-1]
-scale = 1.5
+# git ignored local-settings.toml
+# scale = 1.5
 workspaces = "dynamic"
 workspace_axis = "vertical"

@@ -53,3 +53,8 @@ button_glyph = "never"
 scale = 1.5
 workspaces = "dynamic"
 workspace_axis = "vertical"
+
+[output.DP-1]
+scale = 1.5
+workspaces = "dynamic"
+workspace_axis = "vertical"

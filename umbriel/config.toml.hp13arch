@@ -59,6 +59,6 @@ workspace_axis = "vertical"
 
 # LG Ultra, HDMI connection
 [output.DP-1]
-scale = 1.2
+scale = 1.5
 workspaces = "dynamic"
 workspace_axis = "vertical"

@@ -1,0 +1,4 @@
+[widget.toggle_2]
+enabled = true # @hypr-layout-switcher
+show_label = false
+type = "maddingo/hypr-layout-switcher:toggle"

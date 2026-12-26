@@ -1,0 +1,8 @@
+[storage]
+key_source = "file"
+key_file = "/home/tom/.config/noctalia/noctalia-storage-key"
+
+[widget.toggle]
+enabled = true # @hypr-layout-switcher
+show_label = false
+type = "maddingo/hypr-layout-switcher:toggle"

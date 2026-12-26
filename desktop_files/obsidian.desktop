@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Obsidian
+Comment=Markdown Knowledge Base
+Exec=sh -c '~/Applications/Obsidian.AppImage' %u
+Icon=obsidian
+Terminal=false
+Categories=Office;
+MimeType=x-scheme-handler/obsidian;
+StartupWMClass=obsidian

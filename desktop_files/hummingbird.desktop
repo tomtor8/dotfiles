@@ -2,7 +2,8 @@
 Type=Application
 Name=Hummingbird
 Comment=Music player
-Exec=sh -c '~/Code/appimages/hummingbird-x86_64.AppImage'
+Exec=sh -c '~/Applications/hummingbird-x86_64.AppImage'
 Icon=/usr/share/icons/Papirus-Dark/64x64/apps/netease-cloud-music-gtk.svg
 Terminal=false'
+MimeType=audio/mpeg;audio/mp4;audio/aac;audio/flac;audio/ogg;audio/x-vorbis+ogg;audio/x-opus+ogg;audio/x-wav;audio/x-aiff;audio/x-ms-wma;audio/x-matroska;audio/webm;audio/x-mpegurl;
 Categories=AudioVideo;Audio;Player;

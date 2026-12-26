@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=LosslessCut
+GenericName=Video Trimmer
+Comment=Cut and merge video and audio without re-encoding
+Exec=sh -c '~/Applications/LosslessCut-linux-x86_64.AppImage' %F
+Icon=video-x-generic
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
+MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;video/mp2t;audio/mpeg;audio/mp4;audio/flac;audio/x-wav;
+Keywords=cut;trim;merge;video;ffmpeg;
+StartupWMClass=losslesscut

@@ -2,44 +2,56 @@
 
 # command cp guards against the alias cp set down below
 run-hyprland() {
-    local src="$HOME/.local/share/dotfiles/noctalia/noctalia-for-hyprland.toml"
     local dst="$HOME/.config/noctalia/config.toml"
+    local marker='# @hypr-layout-switcher$'
 
-    diff -Z -B "$src" "$dst" >/dev/null
-    case $? in
-    0) ;;
-    1)
-        command cp "$src" "$dst" || {
-            echo "run-hyprland: failed to copy noctalia config" >&2
-            return 1
-        }
-        ;;
-    *)
-        echo "diff command error while comparing noctalia configs" >&2
+    if [[ -n $WAYLAND_DISPLAY || -n $DISPLAY ]]; then
+        echo "run-hyprland: a graphical session is already running" >&2
         return 1
-        ;;
-    esac
+    fi
+
+    if ! command -v start-hyprland >/dev/null; then
+        echo "run-hyprland: start-hyprland not found" >&2
+        return 127
+    fi
+
+    if [[ ! -f $dst ]]; then
+        echo "run-hyprland: $dst not found" >&2
+    elif [[ ! -r $dst || ! -w $dst ]]; then
+        echo "run-hyprland: $dst is not readable and writable" >&2
+    elif ! grep -qE "=\s*(true|false)\s*$marker" "$dst"; then
+        echo "run-hyprland: no true/false line with the marker in $dst" >&2
+    elif ! sed -i -E "/$marker/ s/=\s*(true|false)/= true/" "$dst"; then
+        echo "run-hyprland: could not update $dst" >&2
+    fi
+
     start-hyprland "$@"
 }
 
 run-umbriel() {
-    local src="$HOME/.local/share/dotfiles/noctalia/noctalia-for-umbriel.toml"
     local dst="$HOME/.config/noctalia/config.toml"
+    local marker='# @hypr-layout-switcher$'
 
-    diff -Z -B "$src" "$dst" >/dev/null
-    case $? in
-    0) ;;
-    1)
-        command cp "$src" "$dst" || {
-            echo "run-umbriel: failed to copy noctalia config" >&2
-            return 1
-        }
-        ;;
-    *)
-        echo "diff command error while comparing noctalia configs" >&2
+    if [[ -n $WAYLAND_DISPLAY || -n $DISPLAY ]]; then
+        echo "run-umbriel: a graphical session is already running" >&2
         return 1
-        ;;
-    esac
+    fi
+
+    if ! command -v start-umbriel >/dev/null; then
+        echo "run-umbriel: start-umbriel not found" >&2
+        return 127
+    fi
+
+    if [[ ! -f $dst ]]; then
+        echo "run-umbriel: $dst not found" >&2
+    elif [[ ! -r $dst || ! -w $dst ]]; then
+        echo "run-umbriel: $dst is not readable and writable" >&2
+    elif ! grep -qE "=\s*(true|false)\s*$marker" "$dst"; then
+        echo "run-umbriel: no true/false line with the marker in $dst" >&2
+    elif ! sed -i -E "/$marker/ s/=\s*(true|false)/= false/" "$dst"; then
+        echo "run-umbriel: could not update $dst" >&2
+    fi
+
     start-umbriel "$@"
 }
 

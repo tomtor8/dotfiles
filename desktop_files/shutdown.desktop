@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Shut Down
+Comment=Shut down the computer
+Exec=fish -c "sleep 1; ~/Projects/fish/noctalia_scripts/session.fish --shutdown"
+Icon=system-shutdown
+Terminal=false
+StartupNotify=false
+Categories=System;
+Keywords=shutdown;poweroff;

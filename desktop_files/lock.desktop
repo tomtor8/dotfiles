@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Lock Screen
+Comment=Lock the screen
+Exec=sh -c "sleep 1; noctalia msg session lock"
+Icon=system-lock-screen
+Terminal=false
+StartupNotify=false
+Categories=System;
+Keywords=lock;

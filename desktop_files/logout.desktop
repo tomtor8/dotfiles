@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Log Out
+Comment=Log out of the session
+Exec=fish -c "sleep 1; ~/Projects/fish/noctalia_scripts/session.fish --logout"
+Icon=system-log-out
+Terminal=false
+StartupNotify=false
+Categories=System;
+Keywords=logout;exit;session;sign out;

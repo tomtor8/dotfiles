@@ -2,7 +2,7 @@ include=~/.local/share/dotfiles/fuzzel/themes/ayu-dark-hp16.ini
 font=Lexend Medium:size=16
 use-bold=yes
 icon-theme=Papirus-Dark
-icons-enabled=false
+icons-enabled=true
 terminal=foot -a '{cmd}' -T '{cmd}' {cmd}
 lines=10
 width=30

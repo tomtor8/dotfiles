@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Lock Screen and Suspend
+Comment=Lock the screen and suspend
+Exec=sh -c "sleep 1; noctalia msg session lock-and-suspend"
+Icon=system-suspend
+Terminal=false
+StartupNotify=false
+Categories=System;
+Keywords=lock;suspend;sleep;

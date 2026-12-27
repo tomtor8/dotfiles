@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Reboot
+Comment=Reboot the computer
+Exec=fish -c "sleep 1; ~/Projects/fish/noctalia_scripts/session.fish --reboot"
+Icon=system-reboot
+Terminal=false
+StartupNotify=false
+Categories=System;
+Keywords=reboot;

@@ -21,11 +21,16 @@ mkdirr firstdir seconddir thirddir
 # then cd's to the thirddir
 ```
 
-# hex2rgb and rgb2hex
+## hex2rgb and rgb2hex
 
 Fish functions for converting colors between hex and RGB(A).
 
-## hex2rgb
+### Copy the output to clipboard
+
+Use the optional `-c` or `--copy` flag after the function name.
+Tab completes the flag.
+
+### hex2rgb
 
 The `#` is optional. Quote the value if you include it.
 
@@ -34,7 +39,7 @@ hex2rgb '#121317'    # rgb(18, 19, 23)
 hex2rgb 121317cc     # rgba(18, 19, 23, 0.8)
 ```
 
-## rgb2hex
+### rgb2hex
 
 Accepts `rgb()`, `rgba()` or plain numbers, with or without spaces.
 Color values range from 0 to 255, alpha from 0 to 1.
@@ -45,7 +50,7 @@ rgb2hex 'rgba(18,19,23,0.8)'    # #121317cc
 rgb2hex 18 19 23                # #121317
 ```
 
-## Completion
+### Completion
 
 Copy a color, type the command and a space, then press **Tab**.
 A matching clipboard value is offered as a completion.

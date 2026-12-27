@@ -1,16 +1,16 @@
-/* Ayu Dark Theme with Yellow Accent
-Based on the Ayu Dark color palette: https://github.com/ayu-theme/ayu-colors */
+/* Rose Pine Theme with Rose Accent
+Based on the Rose Pine color palette: https://rosepinetheme.com/palette */
 
-/* Ayu Dark Colors */
-@define-color accent #E6B450; /* Ayu Dark Yellow (Gold) */
-@define-color red #F07178; /* Ayu Red */
-@define-color green #C2D94C; /* Ayu Green */
-@define-color text #E6E1CF; /* Ayu Foreground (Light Grey) */
+/* Rose Pine Colors */
+@define-color accent #ebbcba; /* Rose */
+@define-color red #eb6f92; /* Love */
+@define-color green #9ccfd8; /* Foam (Rose Pine has no true green) */
+@define-color text #e0def4; /* Text */
 
 /* Surface Colors */
-@define-color base #0F1419; /* Ayu Dark Background (Deep Charcoal) */
-@define-color crust #0B0E14; /* Darker shade for contrast */
-@define-color surface_0 #131721; /* Slightly lighter for panels/popovers */
+@define-color base #191724; /* Base */
+@define-color crust #16141f; /* Darker shade for contrast */
+@define-color surface_0 #1f1d2e; /* Surface, for panels/popovers */
 
 /* Adwaita stuff */
 @define-color accent_color @accent;
@@ -55,11 +55,11 @@ Based on the Ayu Dark color palette: https://github.com/ayu-theme/ayu-colors */
 @define-color warning_color @accent;
 
 @define-color error_bg_color @red;
-@define-color error_fg_color @text;
+@define-color error_fg_color @crust;
 @define-color error_color @red;
 
 @define-color success_bg_color @green;
-@define-color success_fg_color @text;
+@define-color success_fg_color @crust;
 @define-color success_color @green;
 
 @define-color destructive_bg_color @red;

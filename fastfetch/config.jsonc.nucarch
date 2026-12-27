@@ -45,7 +45,6 @@
       "type": "command",
       "key": "  󰚰",
      //"keyColor": "green",
-     // "text": "grep \"starting full system upgrade\" /var/log/pacman.log | tail -n 1 | awk -F'[[T]' '{print \"system update on \" $2 \" at \" substr($3, 1, 8)}'"
       "text": "last=$(grep 'starting full system upgrade' /var/log/pacman.log | tail -n 1 | awk -F'[][]' '{print $2}'); s=$(( $(date +%s) - $(date -d $last +%s) )); echo last system update $((s/86400))d $((s%86400/3600))h $((s%3600/60))m ago"
     },
     "break",

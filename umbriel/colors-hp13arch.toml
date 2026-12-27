@@ -11,16 +11,16 @@ backdrop = "#000000FF"
 shadow = "#0000007F"
 
 [colors.border]
-focused = "#9ccfd8aa"
+focused = "#908CAAFF"
 unfocused = "#313244FF"
 
 [colors.tab_bar]
 active = "#191724"
-active_text = "#ebbcba"
+active_text = "#EBBCBA"
 
 [colors.title_bar]
 background = "#191724"
 background_unfocused = "#191724"
-close = "#eb6f92"
-minimize = "#f6c177"
-maximize = "#9ccfd8"
+close = "#EB6F92"
+minimize = "#F6C177"
+maximize = "#9CCFD8"

@@ -41,7 +41,7 @@ body {
   --anim-motion-jumpy: cubic-bezier(0.68, -0.55, 0.27, 1.55);
   --anim-motion-swing: cubic-bezier(0, 0.55, 0.45, 1);
   --blockquote-border-thickness: 2px;
-  --blockquote-font-style: normal;
+  --blockquote-font-style: italic;
   --blockquote-color: inherit;
   --blockquote-background-color: transparent;
   --bold-weight: var(--font-semibold);
@@ -444,13 +444,13 @@ body {
   --table-border-width: 1px;
   --table-border-color: var(--background-modifier-border);
   --table-white-space: normal;
-  --table-header-background: var(--table-background);
+  --table-header-background: var(--background-primary-alt);
   --table-header-background-hover: inherit;
   --table-header-border-width: var(--table-border-width);
   --table-header-border-color: var(--table-border-color);
   --table-header-font: inherit;
-  --table-header-size: var(--font-smaller);
-  --table-header-weight: var(--font-normal);
+  --table-header-size: var(--font-text-size);
+  --table-header-weight: var(--font-bold);
   --table-header-color: var(--text-muted);
   --table-text-size: inherit;
   --table-text-color: inherit;
@@ -618,6 +618,7 @@ del,
 .cm-s-obsidian span.cm-quote {
   --blockquote-border-color: var(--ctp-lavender);
   --blockquote-color: var(--ctp-rosewater);
+  font-style: italic;
 }
 
 .cm-em.cm-strong,
